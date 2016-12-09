@@ -1,5 +1,4 @@
-# H1
-**The CODES Project**
+# **The CODES Project**
 
 The goal of the CODES project is use highly parallel simulation to explore the design of exascale storage/network architectures and distributed data-intensive science facilities.
 
