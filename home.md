@@ -14,6 +14,9 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 [Components of CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-components)
 
 [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
+* [Multi-rail fat tree network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree)
 * [Dragonfly network model (Dally style)] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
 * [Dragonfly network model (Cray style)] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly)
+* [LogGP network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
+
 [Best practices for developing CODES models]
