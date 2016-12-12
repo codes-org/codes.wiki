@@ -1,4 +1,3 @@
-
 # CODES Network Models
 
 model-net is a set of networking APIs and models intended to provide
@@ -69,7 +68,7 @@ model-net tracks basic statistics for each LP such as bytes sent/received and
 time spent sending/receiving messages. If LP-IO has been enabled in the
 program, they will be printed to the specified directory.
 
-### model-net models
+### Network models supported
 
 Currently, model-net contains a combination of analytical models and specific
 models for high-performance networking, with an HPC bent. 
