@@ -114,3 +114,6 @@ mpirun -np 4 ./bin/model-net-mpi-replay --sync=3 --disable_compute=1
   --num_net_traces=1728 --
   ../src/network-workloads/conf/dragonfly-custom/modelnet-test-dragonfly-theta.conf
 ```
+## Debugging Tips
+Set DUMP_CONNECTIONS debugging option to see the detailed local and global
+  channel connectivity of routers in src/networks/model-net/dragonfly-custom.C
