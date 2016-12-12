@@ -182,11 +182,12 @@ a unique file per rank. Relevant configuration parameters are:
 
 ### Recorder IO workload
 
-TODO...
+Recorder has both a static and a dynamic library that may be linked to a given application (preloaded at runtime in the case of the dynamic library). Whenever an MPI process calls an I/O function that is instrumented at a specific layer of the I/O stack by Recorder, the timestamp, function name, arguments, return value, and the duration of the function are stored into a per-process trace file. 
+
+For more details, see "Techniques for Modeling Large-Scale HPC I/O Workloads" by S. Snyder et al. in PMBS workshop held in conjunction with SC'15.
 
 ### Checkpoint IO workload
-
-TODO...
+The checkpoint I/O workload is based on the optimum checkpointing interval for applications to minimize both the time spent writing checkpoints and the time recomputing lost work due to failure, given the system’s expected mean time to failure (MTTF), the amount of data to be checkpointed, and the available storage bandwidth.  The amount of data to be checkpointed, storage/network bandwidth and MTTF can be configured by the user in the config files.  See codes-storage-server repo (README) for more details on how to use the checkpoint IO workload. 
 
 ## Network
 
