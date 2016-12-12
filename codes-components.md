@@ -224,7 +224,7 @@ model for use at src/util/templates/lp_template.* .
 We recommend the use of codes/lp-msg.h to standardize LP event headers, making it
 easier to identify messages.
 
-## Utility models
+## Storage/Utility models
 
 ### Local storage model
 
@@ -264,7 +264,7 @@ I/O requests come in. Additionally, an explicit queue has been added and
 provides a simple FIFO+priority mechanism. To use, in the "lsm" group set
 "enable_scheduler" to the value "1".
 
-## Resource model
+### Resource model
 
 The resource model presents a simple integer counter representing some finite
 resource (e.g., bytes of memory available). LPs request some number of units of
