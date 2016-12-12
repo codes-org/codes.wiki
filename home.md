@@ -8,8 +8,12 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 ## Links
 [Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
+
 [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
+
 [Components of CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-components)
+
 [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
 * [Dragonfly network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
+
 [Best practices for developing CODES models]
