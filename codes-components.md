@@ -28,7 +28,7 @@ The API is located at codes/configuration.h, which provides various types of
 access into the simulation configuration. Detailed configuration files can be
 found at doc/example/example.conf and doc/example_heterogeneous/example.conf.
 
-## LP mapping
+### LP mapping
 
 The codes-mapping API maps user LPs to global LP IDs, providing numerous
 options for modulating the namespace under which the mapping is conducted.
