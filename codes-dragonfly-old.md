@@ -1,6 +1,6 @@
 # CODES Dragonfly Network Model (Dally style)
 
-This file describes the setup and configuration for the ROSS dragonfly network model. For more details on how the dragonfly model is 
+This file describes the setup and configuration for the ROSS dragonfly network model. For more details on how the dragonfly model is laid out, see the "Technology-driven highly scalable dragonfly topology"paper by Kim,Dally et al. 
 
 ## Model of the dragonfly network topology
 
