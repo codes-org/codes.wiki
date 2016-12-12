@@ -353,3 +353,29 @@ The messaging API is given by codes/model-net.h, through the
 model_net_event family of functions. Usage can be found in the example program
 of the codes-base repository.
 
+## LP configuration / mapping
+
+model-net LPs, like any other LP in CODES/ROSS, require specification in the
+configuration file as well as LP-specific parameters. To identify model-net LPs
+to CODES, we use the naming scheme of prefixing model-net LP names with the
+string "modelnet_". For example, the "simplenet" LP (see "model-net models")
+would be specified in the LPGROUPS section as "modelnet_simplenet". 
+
+Currently, model-net LPs expect their configuration values in the PARAMS
+section. This is due to historical precedent and may be changed in the future
+to use their own dedicated section. There are a combination of general
+model-net parameters and model-specific parameters. The general parameters are:
+* modelnet_order - this is the only required option. model-net assigns integer
+  IDs to the different types of networks used (independent of annotation) so
+  that the user can differentiate between different network topologies without
+  knowing the particular models used. All models used in the CODES
+  configuration file must be referenced in the parameter. See
+  doc/example_heterogeneous in the codes-base repository.
+* packet_size - the size of packets in bytes. model-net will break messages into
+* modelnet_scheduler - the algorithm for scheduling packets when multiple
+  concurrent messages are being processed. Options can be found in the
+  SCHEDULER_TYPES macro in codes/model-net-sched.h). In particular, the
+  "priority" scheduler requires two additional parameters in PARAMS:
+  "prio-sched-num-prios" and "prio-sched-sub-sched", the former of which sets
+  the number of priorities to use and the latter of which sets the scheduler
+  used for messages with the same priority.
