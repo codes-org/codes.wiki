@@ -8,4 +8,4 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 
 *  [Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
-* [Getting Started] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
+* [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
