@@ -42,13 +42,13 @@ working from the CODES master branches, use the ROSS master branch.
     dedicated build directory if you prefer out-of-tree builds.  The CC
     environment variable must refer to an MPI compiler.
 
-    ```
+   ```
 mkdir build
     cd build
     ../configure --prefix=/path/to/codes/install CC=mpicc CXX=mpicxx PKG_CONFIG_PATH=/path/to/ross/install/lib/pkgconfig
-
 ```
-    To enable network tracing with dumpi
+
+   To enable network tracing with dumpi
     (http://sst.sandia.gov/about_dumpi.html), use the option
    ` --with-dumpi=/path/to/dumpi/install `with configure.
 
