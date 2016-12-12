@@ -162,8 +162,8 @@ router(1, m, c) is connected to (1, m, c') iff c-c' in X' (2)
 router(0, x, y) is connected to (1, m, c)  iff y = mx+c   (3)
 ```
 
-Further configuration and model setup can be found at
+Further configuration and model setup can be found at [slim fly network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-slimfly).
 
 #### Fat Tree
 
-The fat tree network model in CODES is a 3-level fat tree network with options for pruned-fat tree (Summit system style) and full fat tree configurations. Routing options supported are static and adaptive routings. For more details on configuration and model setup, see 
+The fat tree network model in CODES is a 3-level fat tree network with options for pruned-fat tree (Summit system style) and full fat tree configurations. Routing options supported are static and adaptive routings. For more details on configuration and model setup, see [Multirail fat tree model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree).
