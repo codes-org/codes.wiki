@@ -462,5 +462,25 @@ A newer version of dragonfly model that supports a Cray style network is also
 available. Instructions can be found at src/model-net/doc/README.dragonfly-custom.txt.
 
 #### Slim Fly 
+Introduced by Besta and Hoefler, the slim fly is a hierarchical topology having 
+many groups of interconnected routers constructed following McKay, Miller, Siran 
+(MMS) graphs. Routers are grouped into two subgraphs, each containing "q" groups with
+"q" routers per group. Unlike the dragonfly network, the slimfly does not have
+fully connected router groups. Intragroup connections are determined by equations
+(1) and (2) (equation one for routers in subgraph 0 and equation 2 for routers in
+subgraph 1). No connections exist between router groups within the same subgraph, 
+resulting in a bipartite graph between subgraphs. Each router has "h" global connections,
+which connect to routers in the opposing subgraph and are governed by equation (3). 
+Each router has “p” number of compute nodes connected to it. The theoretical upper 
+bound for bisection bandwidth for the Slim Fly 
+topology is achieved when p = floor(k/2).
+
+```
+router(0, x, y) is connected to (0, x, y') iff y-y' in X  (1)
+router(1, m, c) is connected to (1, m, c') iff c-c' in X' (2)
+router(0, x, y) is connected to (1, m, c)  iff y = mx+c   (3)
+```
+
+Further configuration and model setup can be found at
 
 #### Fat Tree
