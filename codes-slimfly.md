@@ -130,10 +130,7 @@ ROSS conservative mode:
 
 ROSS optimistic mode:
 
-```
-mpirun -np 8 tests/modelnet-test --sync=3 -- tests/conf/modelnet-test-slimfly.conf
-
-```
+`mpirun -np 8 tests/modelnet-test --sync=3 -- tests/conf/modelnet-test-slimfly.conf`
 
 ## Performance optimization tips for ROSS slim fly model
 - For large-scale slim fly runs, the model has significant speedup in optimistic mode than the conservative mode.
