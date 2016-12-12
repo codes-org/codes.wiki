@@ -108,7 +108,7 @@ The only configuration entry the LogGP model requires is
 configuration file.
 
 For more details on gathering parameters for the LogGP model, as well as it's
-usage and caveats, see [CODES loggp network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp). 
+usage and caveats, see [Loggp network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp). 
 
 #### Torus
 The torus model (model-net LP name: "torus") represents a torus topology with
@@ -119,8 +119,7 @@ performed in:
     ACM SIGSIM conference on Principles of Advanced Discrete Simulations
     (PADS), 2014.
 
-The configuration and model setup can be found at:
-src/model-net/doc/README.torus.txt
+The configuration and model setup can be found at [torus network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-torus)
 
 #### Dragonfly
 
@@ -166,4 +165,4 @@ Further configuration and model setup can be found at [slim fly network model](h
 
 #### Fat Tree
 
-The fat tree network model in CODES is a 3-level fat tree network with options for pruned-fat tree (Summit system style) and full fat tree configurations. Routing options supported are static and adaptive routings. For more details on configuration and model setup, see [Multirail fat tree model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree).
+The fat tree network model in CODES is a 3-level fat tree network with options for pruned-fat tree (Summit system style) and full fat tree configurations. Routing options supported are static and adaptive routings. For more details on configuration and model setup, see [multirail fat tree model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree).
