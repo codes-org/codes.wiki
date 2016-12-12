@@ -1,4 +1,4 @@
-Getting Started
+# Getting Started
 ---------------
 
 This document serves the following purposes:
