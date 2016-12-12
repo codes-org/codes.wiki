@@ -140,7 +140,7 @@ present in every LP group with a "modelnet_dragonfly" LP.
 Further configuration and model setup can be found at
 src/model-net/doc/README.dragonfly.txt.
 A newer version of dragonfly model that supports a Cray style network is also
-available. Instructions can be found at src/model-net/doc/README.dragonfly-custom.txt.
+available. Instructions can be found at [Dragonfly Custom Model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly).
 
 #### Slim Fly 
 Introduced by Besta and Hoefler, the slim fly is a hierarchical topology having 
