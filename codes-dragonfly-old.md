@@ -1,6 +1,6 @@
 # CODES Dragonfly Network Model (Dally style)
 
-This file describes the setup and configuration for the ROSS dragonfly network model.
+This file describes the setup and configuration for the ROSS dragonfly network model. For more details on how the dragonfly model is 
 
 ## Model of the dragonfly network topology
 
@@ -101,3 +101,19 @@ Some other dragonfly specific parameters in the PARAMS section are
 ** All the above bandwidth parameters are in Gigabytes/sec.
 * routing: the routing algorithm can be minimal, nonminimal, adaptive or
   prog-adaptive.
+
+## Running ROSS dragonfly network model
+- To run the dragonfly network model with the model-net test program, the following options are available
+
+ROSS serial mode:
+`./tests/modelnet-test --sync=1 -- tests/conf/modelnet-test-dragonfly.conf`
+
+ROSS conservative mode:
+
+```
+mpirun -np 8 tests/modelnet-test --sync=2 -- tests/conf/modelnet-test-dragonfly.conf
+
+```
+ROSS optimistic mode:
+
+`mpirun -np 8 tests/modelnet-test --sync=3 -- tests/conf/modelnet-test-dragonfly.conf`
