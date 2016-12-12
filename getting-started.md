@@ -10,7 +10,8 @@ This document serves the following purposes:
 * Walk through the CODES example model, which shows the majority of CODES
   features currently available.
 
-= CODES/ROSS resources
+CODES/ROSS resources
+--------------
 
 CODES and ROSS share a mailing list. It is at:
 https://lists.mcs.anl.gov/mailman/listinfo/codes-ross-users
