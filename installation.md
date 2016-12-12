@@ -8,7 +8,7 @@ release (0.5.2), ROSS's latest commit hash was d3bdc07, so this revision is
 working from the CODES master branches, use the ROSS master branch.
 
 ```
-git clone http://github.com/carothersc/ROSS.git
+    git clone http://github.com/carothersc/ROSS.git
     # if using 0.5.2 release: git checkout d3bdc07
     cd ROSS
     mkdir build
