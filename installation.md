@@ -1,3 +1,5 @@
+Installation Guide
+
 0 - Checkout, build, and install the trunk version of ROSS
 (https://github.com/carothersc/ROSS). At the time of
 release (0.5.2), ROSS's latest commit hash was d3bdc07, so this revision is
