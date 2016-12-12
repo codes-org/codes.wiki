@@ -1,4 +1,5 @@
 Installation Guide
+-----------------
 
 0 - Checkout, build, and install the trunk version of ROSS
 (https://github.com/carothersc/ROSS). At the time of
