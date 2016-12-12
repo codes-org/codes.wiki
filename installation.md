@@ -66,7 +66,7 @@ mkdir build
     ./configure --enable-libdumpi --prefix=$INSTALL_PATH
 
 ```
-    Use the --with-darshan argument to configure to enable the optional
+4- Use the --with-darshan argument to configure to enable the optional
     Darshan I/O workload generator
     (http://www.mcs.anl.gov/research/projects/darshan/).  In order to use
     this option, you must either have the darshan-util portion
