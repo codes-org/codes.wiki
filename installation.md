@@ -61,12 +61,12 @@ mkdir build
     For building DUMPI with mpich3 versions and higher, use the following build
     options:
 
-    ```
-CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
+  ```
+ CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
     ./configure --enable-libdumpi --prefix=$INSTALL_PATH
-```
 
-    Use the `--with-darshan` argument to configure to enable the optional
+```
+    Use the --with-darshan argument to configure to enable the optional
     Darshan I/O workload generator
     (http://www.mcs.anl.gov/research/projects/darshan/).  In order to use
     this option, you must either have the darshan-util portion
