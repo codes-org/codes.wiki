@@ -108,7 +108,7 @@ The only configuration entry the LogGP model requires is
 configuration file.
 
 For more details on gathering parameters for the LogGP model, as well as it's
-usage and caveats, see the document src/model-net/doc/README.loggp.txt. 
+usage and caveats, see [CODES loggp network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp). 
 
 #### Torus
 The torus model (model-net LP name: "torus") represents a torus topology with
