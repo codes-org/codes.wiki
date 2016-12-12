@@ -1,4 +1,4 @@
-#CODES Dragonfly Model (Beta Version)
+# CODES Dragonfly Model (Beta Version)
 
 ## Network Layout 
 - The network layout for the custom dragonfly model is similar to Cray XC
