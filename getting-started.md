@@ -353,7 +353,7 @@ The messaging API is given by codes/model-net.h, through the
 model_net_event family of functions. Usage can be found in the example program
 of the codes-base repository.
 
-## LP configuration / mapping
+## #LP configuration / mapping
 
 model-net LPs, like any other LP in CODES/ROSS, require specification in the
 configuration file as well as LP-specific parameters. To identify model-net LPs
@@ -379,3 +379,51 @@ model-net parameters and model-specific parameters. The general parameters are:
   "prio-sched-num-prios" and "prio-sched-sub-sched", the former of which sets
   the number of priorities to use and the latter of which sets the scheduler
   used for messages with the same priority.
+
+### Statistics tracking
+
+model-net tracks basic statistics for each LP such as bytes sent/received and
+time spent sending/receiving messages. If LP-IO has been enabled in the
+program, they will be printed to the specified directory.
+
+### model-net models
+
+Currently, model-net contains a combination of analytical models and specific
+models for high-performance networking, with an HPC bent. 
+
+Configuration files for each model can be found in tests/conf, under the name
+"model-net-test*.conf".
+
+#### Simplenet/SimpleP2P
+
+The Simplenet and SimpleP2P models (model-net LP names "simplenet" and
+"simplep2p") are basic queued point-to-point latency/bandwidth models, assuming
+infinite packet buffering when routing. These are best used for models that
+require little fidelity out of the network performance. SimpleP2P is the same
+model as Simplenet, except it provides heterogeneous link capacities from point
+to point. Rather than a single entry, it requires files containing a matrix of
+point-to-point bandwidths and latencies. 
+
+Simplenet models require two configuration parameters: "net_startup_ns" and
+"net_bw_mbps", which define the startup and bandwidth costs in nanoseconds and
+megabytes per second, respectively. SimpleP2P requires two configuration files
+for the latency and bandwidth costs: "net_latency_ns_file" and
+"net_bw_mbps_file".
+
+More details about the models can be found at
+src/networks/model-net/doc/README.simplenet.txt and
+src/networks/model-net/doc/README.simplep2p.txt, respectively.
+
+#### LogGP
+
+The LogGP model (model-net LP name: "loggp"), based on the LogP
+model, is a more advanced analytical model, containing point-to-point latency
+("L"), CPU overhead ("o"), a minimum time between consecutive messages ("gap",
+or "g"), and a time-per-byte-sent ("G") independent from the gap.
+
+The only configuration entry the LogGP model requires is
+"PARAMS:net_config_file", which points to a file with path *relative* to the
+configuration file.
+
+For more details on gathering parameters for the LogGP model, as well as it's
+usage and caveats, see the document src/model-net/doc/README.loggp.txt. 
