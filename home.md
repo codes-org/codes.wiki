@@ -6,4 +6,5 @@ Our simulations build upon the Rensselaer Optimistic Simulation System (ROSS), a
 
 The CODES project is a collaboration between the Mathematics and Computer Science department at Argonne National Laboratory and Rensselaer Polytechnic Institute. We also collaborate with Lawrence Livermore National Laboratory for modeling HPC interconnect systems.
 
-[Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
+
+*  [Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
