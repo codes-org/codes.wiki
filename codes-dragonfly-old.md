@@ -148,13 +148,13 @@ ROSS optimistic mode:
   prog-adaptive.
 
 - Running CODES dragonfly model with AMG 27 rank trace in optimistic mode:
-  ```
+
+```
 mpirun -np 4 ./src/models/network-workloads/model-net-mpi-replay --sync=3
   --batch=2 --disable_compute=1 --workload_type="dumpi"
   --workload_file=../../df_traces/AMG/df_AMG_n27_dumpi/dumpi-2014.03.03.14.55.00-
   --num_net_traces=27 --
   ../src/models/network-workloads/conf/modelnet-mpi-test-dragonfly.conf 
-
 ```
   
 *  batch is ROSS specific parameter that specifies the number of iterations the
