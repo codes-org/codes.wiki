@@ -48,11 +48,13 @@ Running torus model test program
 
 ROSS serial mode: 
 
+```
 ./tests/modelnet-test --sync=1 -- tests/conf/modelnet-test-torus.conf
 
+```
 ROSS optimistic mode:
 
-mpirun -np 4 ./tests/modelnet-test --sync=3 -- tests/conf/modelnet-test-torus.conf
+`mpirun -np 4 ./tests/modelnet-test --sync=3 -- tests/conf/modelnet-test-torus.conf`
 
 ## Running torus model with DUMPI application traces
 
@@ -85,13 +87,15 @@ mpirun -np 4 ./src/models/network-workloads/model-net-mpi-replay --sync=3
 
 ```  
  
- [batch is ROSS specific parameter that specifies the number of iterations the
+ 
+*  batch is ROSS specific parameter that specifies the number of iterations the
   simulation must process before checking the top event scheduling loop for
   anti-messages. A smaller batch size comes with fewer rollbacks. The GVT
   synchronization is done after every batch*gvt-interval epochs (gvt-interval
   is 16 by default).
   
-  num_net_traces is the number of MPI processes to be simulated from the trace
+ 
+*   num_net_traces is the number of MPI processes to be simulated from the trace
   file. With the torus and dragonfly networks, the number of simulated network
   nodes may not exactly match the number of MPI processes. This is because the
   simulated network nodes increase in specific increments for e.g. the number
@@ -100,6 +104,7 @@ mpirun -np 4 ./src/models/network-workloads/model-net-mpi-replay --sync=3
   this mismatch, we must ensure that the network nodes in the config file are
   equal to or greater than the MPI processes to be simulated from the trace.
   
-  disable_compute is an optional parameter which if set, will make the
-  simulation disregard the compute times from the MPI traces. ]
+  
+*  disable_compute is an optional parameter which if set, will make the
+  simulation disregard the compute times from the MPI traces. 
 
