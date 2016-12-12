@@ -9,7 +9,7 @@ also given at src/networks/model-net/doc/README.
 
 ## Components of model-net
 
-### messaging API
+### Messaging API
 
 model-net provides a few messaging routines for use by LPs. Each specify a
 message payload and an event to execute upon message receipt. They allow for:
