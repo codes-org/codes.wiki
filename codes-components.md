@@ -1,6 +1,6 @@
 # Components of CODES 
 
-  ## Configuration
+## Configuration
 
 The configuration of LPs, LP parameterization, and miscellaneous simulation
 parameters are specified by the CODES configuration system, which uses a
