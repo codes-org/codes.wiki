@@ -1,4 +1,4 @@
-# Workload generator(s)
+# CODES Workload generator(s)
 
 codes-workload is an in-development abstraction layer for feeding I/O / network
 workloads into a simulation. It supports multiple back-ends for generating I/O
