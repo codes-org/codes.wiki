@@ -427,3 +427,39 @@ configuration file.
 
 For more details on gathering parameters for the LogGP model, as well as it's
 usage and caveats, see the document src/model-net/doc/README.loggp.txt. 
+
+#### Torus
+The torus model (model-net LP name: "torus") represents a torus topology with
+arbitrary dimension, used primarily in HPC systems. It is based on the work
+performed in:
+    M. Mubarak, C. D. Carothers, R. B. Ross, P. Carns. “A case study in using
+    massively parallel simulation for extreme-scale torus network co-design”,
+    ACM SIGSIM conference on Principles of Advanced Discrete Simulations
+    (PADS), 2014.
+
+The configuration and model setup can be found at:
+src/model-net/doc/README.torus.txt
+
+#### Dragonfly
+
+The dragonfly model (model-net LP name: "dragonfly") is a network
+topology that utilizes the concept of virtual routers to produce systems with
+very high virtual radix out of network components with a lower radix. The
+topology itself and the simulation model are both described in
+src/networks/model-net/doc/README.dragonfly.txt.
+cite).
+
+The configuration parameters are a little trickier here, as additional LPs
+other than the "modelnet_dragonfly" LP must be specified. "modelnet_dragonfly"
+represent the node LPs (terminals), while a second type "dragonfly_router"
+represents a physical router. At least one "dragonfly_router" LP must be
+present in every LP group with a "modelnet_dragonfly" LP. 
+
+Further configuration and model setup can be found at
+src/model-net/doc/README.dragonfly.txt.
+A newer version of dragonfly model that supports a Cray style network is also
+available. Instructions can be found at src/model-net/doc/README.dragonfly-custom.txt.
+
+#### Slim Fly 
+
+#### Fat Tree
