@@ -138,7 +138,7 @@ represents a physical router. At least one "dragonfly_router" LP must be
 present in every LP group with a "modelnet_dragonfly" LP. 
 
 Further configuration and model setup can be found at
-[Dragonfly model dally style](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
+[Dragonfly model dally style](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old).
 A newer version of dragonfly model that supports a Cray style network is also
 available. Instructions can be found at [Dragonfly Model Cray style](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly).
 
