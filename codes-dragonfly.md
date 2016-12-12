@@ -28,7 +28,7 @@
   generate a custom network configuration, see
   codes/scripts/gen-cray-topo/README.txt
 
-##Routing Protocols
+## Routing Protocols
 - Minimal: Within a group, a minimal route will traverse three intermediate
   hops at the maximum (a source router, an intermediate router if source and
   destination routers do not share the same row or column and the destination
