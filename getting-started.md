@@ -30,7 +30,7 @@ https://lists.mcs.anl.gov/mailman/listinfo/codes-ross-users
   * both the site and repository contain good documentation as well - refer to
     it for an in-depth introduction and overview of ROSS proper
 
-Components of CODES 
+# Components of CODES 
 -----------------
 
 ## Configuration
