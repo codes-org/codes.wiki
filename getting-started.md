@@ -16,7 +16,7 @@ CODES/ROSS resources
 CODES and ROSS share a mailing list. It is at:
 https://lists.mcs.anl.gov/mailman/listinfo/codes-ross-users
 
-== CODES
+## CODES
 
 * main site: http://www.mcs.anl.gov/projects/codes/ 
 * repositories:
@@ -24,7 +24,7 @@ https://lists.mcs.anl.gov/mailman/listinfo/codes-ross-users
   * codes-net (networking component of CODES): git.mcs.anl.gov:radix/codes-net
 * bug tracking: https://trac.mcs.anl.gov/projects/CODES
 
-== ROSS
+## ROSS
 
 * main site, repository, etc.: https://github.com/carothersc/ROSS
   * both the site and repository contain good documentation as well - refer to
@@ -33,7 +33,7 @@ https://lists.mcs.anl.gov/mailman/listinfo/codes-ross-users
 Components of CODES 
 -----------------
 
-== Configuration
+## Configuration
 
 The configuration of LPs, LP parameterization, and miscellaneous simulation
 parameters are specified by the CODES configuration system, which uses a
@@ -61,7 +61,7 @@ The API is located at codes/configuration.h, which provides various types of
 access into the simulation configuration. Detailed configuration files can be
 found at doc/example/example.conf and doc/example_heterogeneous/example.conf.
 
-== LP mapping
+## LP mapping
 
 The codes-mapping API maps user LPs to global LP IDs, providing numerous
 options for modulating the namespace under which the mapping is conducted.
@@ -74,7 +74,7 @@ simple example of the mapping functionality, while the test program
 tests/mapping_test.c with configuration file tests/conf/mapping_test.conf
 extensively demonstrates the mapping API.
 
-=== LP mapping context
+### LP mapping context
 
 In many cases (the resource and local storage model LPs, and modelnet in
 codes-net), the mapping from caller to callee LPs are implicit. The
