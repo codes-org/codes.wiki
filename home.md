@@ -7,9 +7,9 @@ Our simulations build upon the Rensselaer Optimistic Simulation System (ROSS), a
 The CODES project is a collaboration between the Mathematics and Computer Science department at Argonne National Laboratory and Rensselaer Polytechnic Institute. We collaborate with researchers at University of California at Davis to come up with novel methods for analysis and visualizations of large-scale event driven simulations. We also collaborate with Lawrence Livermore National Laboratory for modeling HPC interconnect systems.
 
 ## Links
-*  [Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
-* [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
-*  [Components of CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-components)
-*  [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
-** [Dragonfly network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
-*  [Best practices for developing CODES models]
+[Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
+[CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
+[Components of CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-components)
+[CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
+* [Dragonfly network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
+[Best practices for developing CODES models]
