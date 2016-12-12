@@ -209,3 +209,65 @@ multiple concurrent workloads to be run within the same simulation. Example
 usage can be seen in tests/jobmap-test.c and, for the list allocation method,
 in tests/conf/jobmap-test-list.conf. Note that only the DUMPI trace generator
 has been tested using this interface at this time.
+
+## LP-IO
+
+LP-IO is a set of simple reverse-computation-aware routines for conditionally
+outputting data on a per-LP basis. As the focus is on convenient, small-scale
+data output, data written via LP-IO remains in memory until the end of the
+simulation, or freed upon reverse computation. Large-scale,
+reverse-computation-aware IO is a feature we're thinking about for future
+usage.
+
+The API can be found at codes/lp-io.h and is fairly self-explanatory.
+
+## CODES configurator
+
+The configurator is a set of scripts intended to make the auto-generation of
+multiple CODES configuration files easier, for the purposes of performing
+parameter sweeps of simulations. The configuration file defining the parameters
+in the parameter sweep is defined by a python source file with well-defined
+field names, to maximize flexibility and enable some essential features for
+flexible parameter sweeps (disabling certain combinations of parameters,
+deriving parameters from other parameters in the sweep). The actual replacement
+is driven by token replacement defined by the values in the configuration file.
+
+An exhaustive example can be found at scripts/example. The scripts themselves
+are codes_configurator.py, codes_filter_configs.py, and
+codes_config_get_vals.py, each with detailed usage info. These scripts have
+heavily-overlapping functionality, so in the future these may be merged.
+
+## Miscellaneous utilities
+
+### Workload display utility
+
+For debugging and experimentation purposes, a plain-text "dump" of an IO
+workload can be seen using the utility src/workload/codes-workload-dump
+(it gets installed into $bindir).
+
+### LP template (src/util/templates)
+
+As writing ROSS/CODES models currently entail a not-insignificant amount of
+boilerplate for defining LPs and hooking them into ROSS, we have a template
+model for use at src/util/templates/lp_template.* .
+
+### Generic message header (see best practices)
+
+We recommend the use of codes/lp-msg.h to standardize LP event headers, making it
+easier to identify messages.
+
+## Utility models
+
+### Local storage model
+
+The local storage model (LSM) is fairly simple in design but is sufficient for
+many simulations with reasonable I/O access patterns. It is an
+overhead/latency/bandwidth model that tracks file and offset accesses to
+determine whether to apply seeking penalties to the performance of the access.
+It uses a simple histogram-based approach to parameterization:
+overhead/latency/bandwidth numbers are given relative to different access
+sizes. To gather such parameters, well-known I/O benchmarks such as fio
+(http://git.kernel.dk/?p=fio.git;a=summary) can be used.
+
+The LP name used in configuration is "lsm" and the configuration is expected to
+be in a similarly named standalone group, an example of which is shown below:
