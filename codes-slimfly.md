@@ -16,9 +16,11 @@ Each router has “p” number of compute nodes connected to it. The theoretical
 bound for bisection bandwidth for the Slim Fly 
 topology is achieved when p = floor(k/2).
 
+```
 router(0, x, y) is connected to (0, x, y') iff y-y' in X  (1)
 router(1, m, c) is connected to (1, m, c') iff c-c' in X' (2)
 router(0, x, y) is connected to (1, m, c)  iff y = mx+c   (3)
+```
 
 Example visual of structural layout of routers in subgraph zero for use with the 
 construction equations (1)-(3) (subgraph,x,y):
