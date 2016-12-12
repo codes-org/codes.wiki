@@ -91,19 +91,19 @@ displayed.
 
 Some other dragonfly specific parameters in the PARAMS section are
 
-- local_vc_size: Bytes (default: 8 KiB) that can fit in the channel connecting routers
-within the same group.
-- chunk_size: A full-sized packet of 'packet_size' is divided into smaller
-  flits for transporation (default set to 64 bytes).
-- global_vc_size: Bytes (default: 16 KiB) that can fit in the global channel connecting
-two groups with each other.
-- cn_vc_size: Bytes (default: 8 KiB) that can fit in the channel connecting the network 
-node with its router.
-- local_bandwidth: bandwidth of the channels in GiB/sec connecting the routers within the same group. 
-- global_bandwidth: bandwidth of the global channels in GiB/sec connecting
-  routers of two different groups. Note that each router has 'h' number of global channels 
-  connected to it where a=2p=2h in our configuration.
-- cn_bandwidth: bandwidth of the channel connecing the compute node with the router.
+* - local_vc_size: Bytes (default: 8 KiB) that can fit in the channel connecting routers
+* within the same group.
+* - chunk_size: A full-sized packet of 'packet_size' is divided into smaller
+*   flits for transporation (default set to 64 bytes).
+* - global_vc_size: Bytes (default: 16 KiB) that can fit in the global channel connecting
+* two groups with each other.
+* - cn_vc_size: Bytes (default: 8 KiB) that can fit in the channel connecting the network 
+* node with its router.
+* - local_bandwidth: bandwidth of the channels in GiB/sec connecting the routers within the same group. 
+* - global_bandwidth: bandwidth of the global channels in GiB/sec connecting
+*   routers of two different groups. Note that each router has 'h' number of global channels 
+*   connected to it where a=2p=2h in our configuration.
+* - cn_bandwidth: bandwidth of the channel connecing the compute node with the router.
 ** All the above bandwidth parameters are in Gigabytes/sec.
 - routing: the routing algorithm can be minimal, nonminimal, adaptive or
   prog-adaptive.
