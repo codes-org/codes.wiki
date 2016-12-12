@@ -315,3 +315,41 @@ resource
 The API for the underlying resource data structure can be found in
 codes/resource.h. The user-facing API for communicating with the LP can be
 found in codes/resource-lp.h.
+
+## model-net overview
+
+model-net is a set of networking APIs and models intended to provide
+transparent message passing support between LPs, allowing the underlying
+network LPs to do the work of routing while user LPs model their applications.
+It consists of a number of both simple and complex network models as well as
+configuration utilities and communication APIs. A somewhat stale overview is
+also given at src/networks/model-net/doc/README.
+
+### Components of model-net
+
+#### messaging API
+
+model-net provides a few messaging routines for use by LPs. Each specify a
+message payload and an event to execute upon message receipt. They allow for:
+* push-style messaging, e.g., MPI_Send with an asynchronous MPI_Recv at the
+  receiver.
+* pull-style messaging (e.g., RMA). E.g., LP x issues a pull message event,
+  which reaches LP y. Upon receipt, LP y sends the specified message payload
+  back to LP x. LP x executes the event it specified once the message payload
+  is fully received. Note that, at the modeler level, The pull message event is
+  not seen by the destination LP (LP y in this example).
+* (experimental) initial collective communication support. This is currently
+  being evaluated - more documentation on this feature will follow.
+
+The messaging types, with the exception of the collective routines,
+support specializing by LP annotation, only communicating through model-net LPs
+containing the given annotation. Additionally, there is initial support for
+different message scheduling algorithms - see codes/model-net-sched.h and the
+following section. In particular, message-specific parameters can be set via
+the model_net_set_msg_param function in codes/model-net.h, which currently is
+only used with the "priority" scheduler.
+
+The messaging API is given by codes/model-net.h, through the
+model_net_event family of functions. Usage can be found in the example program
+of the codes-base repository.
+
