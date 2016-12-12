@@ -20,5 +20,6 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 * [LogGP network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
 * [Torus network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-torus)
 * [Slim fly network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-slimfly)
+* [Simple-net network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-simplenet)
 
 [Best practices for developing CODES models]
