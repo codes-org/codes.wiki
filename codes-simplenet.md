@@ -84,7 +84,7 @@ Support in the code is also available for triangular matrices of the format:
 
 ```
 1:2 1:3   ...   1:N
-    2:3 2:4 ... 2:N
+2:3 2:4 ...     2:N
         ...
                 N-1:N
 ```
