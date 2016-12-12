@@ -1,6 +1,7 @@
 # Components of CODES 
 
-## Configuration
+
+*  ## Configuration
 
 The configuration of LPs, LP parameterization, and miscellaneous simulation
 parameters are specified by the CODES configuration system, which uses a
@@ -59,7 +60,8 @@ The header documents the convention. The current best example usage is in the
 CODES sources themselves, i.e. in codes/resource-lp.h, src/util/resource-lp.c,
 codes/local-storage-model.h, and src/util/local-storage-model.c.
 
-## Workload generator(s)
+
+*  ## Workload generator(s)
 
 codes-workload is an in-development abstraction layer for feeding I/O / network
 workloads into a simulation. It supports multiple back-ends for generating I/O
@@ -169,7 +171,8 @@ should be everything up to the rank number. E.g., if the dumpi files are of the
 form "dumpi-YYYY.MM.DD.HH.MM.SS-XXXX.bin", then the input should be
 "dumpi-YYYY.MM.DD.HH.MM.SS-"
 
-##  Workload generator helpers
+
+*  ##  Workload generator helpers
 
 The codes-jobmap API (codes/codes-jobmap.h) specifies mechanisms to initialize
 and run multiple jobs with unique job IDs and linear namespaces, used to allow
@@ -205,7 +208,8 @@ are codes_configurator.py, codes_filter_configs.py, and
 codes_config_get_vals.py, each with detailed usage info. These scripts have
 heavily-overlapping functionality, so in the future these may be merged.
 
-## Miscellaneous utilities
+
+*  ## Miscellaneous utilities
 
 ### Workload display utility
 
@@ -224,7 +228,8 @@ model for use at src/util/templates/lp_template.* .
 We recommend the use of codes/lp-msg.h to standardize LP event headers, making it
 easier to identify messages.
 
-## Storage/Utility models
+
+*  ## Storage/Utility models
 
 ### Local storage model
 
