@@ -25,7 +25,7 @@
       generated that gives information on the file format, dragonfly
       configuration being used, router radix etc. 
       
-      An example utility that reads the binary files and translates it into
+An example utility that reads the binary files and translates it into
       text format can be found at
       src/networks/model-net/read-dragonfly-sample.c (Note that the router
       radix aka RADIX needs to be tuned with the dragonfly configuration in the
