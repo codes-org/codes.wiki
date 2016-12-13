@@ -14,7 +14,7 @@ As an additional utility, we provide a simple debug program,
 src/workload/codes-workload-dump, that processes a given workload and prints to
 standard out.
 
-For more details on I/O workloads, see [CODES I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads). For more details on how to replay application traces on network models, see [CODES DUMPI workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dumpi-workload). For more details on replaying synthetic traffic on network models, see [CODES synthetic traffic]. 
+For more details on I/O workloads, see [CODES I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads). For more details on how to replay application traces on network models, see [CODES DUMPI workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dumpi-workload). For more details on replaying synthetic traffic on network models, see [CODES synthetic traffic](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-synthetic-replay). 
  ##  Workload generator helpers
 
 The codes-jobmap API (codes/codes-jobmap.h) specifies mechanisms to initialize
