@@ -27,6 +27,8 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 [Storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
 
+[Generating job allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations)
+
 [CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
 
 [Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
