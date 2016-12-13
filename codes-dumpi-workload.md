@@ -50,7 +50,7 @@ src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf)
     -- src/network-workloads//conf/modelnet-mpi-test-dfly-amg-216.conf 
 ```
 
---- RUNNING MPI SIMULATION LAYER WITH MULTIPLE WORKLOADS --------
+## Replaying Multiple Application Traces on Network Models
 * Generate job allocation file (random or contiguous) using python scripts.
 
 Allocation options 
