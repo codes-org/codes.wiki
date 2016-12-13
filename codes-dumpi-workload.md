@@ -41,7 +41,6 @@ src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf)
    network nodes and traces.
 
 10- Running the simulation in optimistic mode 
-    
     ```
 mpirun -np 4 ./src/network-workloads//model-net-mpi-replay --sync=3
     --num_net_traces=216 --workload_type="dumpi" --lp-io-dir=amg_216-trace
@@ -49,4 +48,5 @@ mpirun -np 4 ./src/network-workloads//model-net-mpi-replay --sync=3
     --workload_file=/projects/radix-io/mubarak/df_traces/directory/dumpi-2014.03.03.15.09.03- 
     -- src/network-workloads//conf/modelnet-mpi-test-dfly-amg-216.conf 
 ```
+
 
