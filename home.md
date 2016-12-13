@@ -11,7 +11,7 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
 
-[CODES workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
+[Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
 
 [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
 * [Multi-rail fat tree network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree)
@@ -22,7 +22,7 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 * [LogGP network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
 * [Simple-net/SimpleP2P network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-simplenet)
 
-[CODES storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
+[Storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
 
 [CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
 
