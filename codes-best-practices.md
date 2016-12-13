@@ -263,3 +263,31 @@ that have a well-defined end-point in terms of events processed.
 
 Within the LP finalize function, do not call tw_now. The time returned may not
 be consistent in the case of an optimistic simulation.
+
+## Best practices quick reference
+
+NOTE: these may be integrated with the remaining notes or used as a summary of
+section(s).
+
+### ROSS simulation development
+
+
+*  prefer fine-grained, simple LPs to coarse-grained, complex LPs
+1. can simplify both LP state and reverse computation implementation
+1. ROSS is very good at event processing, likely small difference in performance
+
+*  consider separating single-source generation of concurrent events with "feedback" events or "continue" events to self generating multiple concurrent events makes rollback more difficult. 
+
+*  use dummy events to work around "event-less" advancement of simulation time 
+
+*  add a small amount of time "noise" to events to prevent ties
+
+*  prefer more and smaller events to fewer and larger events
+        1. simplifies individual event processing
+       1.   ROSS uses bounded event structure size in communication, so smaller bound $\rightarrow$  less communication overhead
+
+*  prefer placing state in event structure to LP state structure since it simplifies reverse computation -- less persistent state.Tradeoff with previous point - consider efficiency vs.\ complexity
+
+*  try to implement event processing with only LP-local information since reverse computation with collective knowledge is difficult
+
+*  separate ROSS registration from LP configuration functionality
