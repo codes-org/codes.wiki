@@ -87,3 +87,53 @@ headers.  If the definitions are placed in a header then it makes it
 possible for those event and state structs to be used as an ad-hoc interface
 between LPs of different types.
 
+## Coping with time warp / reverse computation
+
+Time warp and ROSS's reverse computation mechanism, while vital to providing
+scalable simulation performance, also complicates model development and
+debugging. This section lists some ways of coping with these kinds of errors,
+and with reverse computation in general.
+
+The time warp protocol is susceptible to certain classes of simulation behavior
+by which LPs are asked to perform messages that are potentially outside the
+scope of the behavior the programmer intended to perform (not including logic
+bugs by the programmer). An excellent discussion of this topic is given in the
+paper ["The Dark Side of Risk (What your mother never told you about Time
+Warp)'' by Nicol and Liu](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=594606).
+
+As a small example, consider two LPs, *A* and *B*. Say *A* has sent some
+message to *B* at some logical time *t*, then at *t+1*, *A* is rolled back and
+sends an anti-message to *B*. However, before *B* can process the anti-message,
+it processes the original message sent by *A* *and* sends a message back to
+*A*. Now, *A* receives a message that resulted from a state that, in *A*'s
+view, is undefined/unexpected.
+
+Depending on the event dependencies between LPs, issues such as the example can
+easily occur in optimistic simulations. In general, when diagnosing these
+issues it is useful to determine the full flow of events coming into an LP and
+ordering dependencies between those events. For example, protocols for
+performing a distributed storage write may have a number of steps represented
+as events. Knowing the order that these events can arrive in the system, and
+whether multiple events from e.g.\ different writes are possible can go a
+long way in determining the vectors for possible errors.
+
+### Self-suspend
+
+Self-suspend is a technique for limiting how far down a path of undefined
+behavior an LP goes when receiving unexpected/undefined combinations of events.
+It is a relatively simple concept that falls into four steps:
+1. 
+1. Aggressively check events for potential unexpected input, putting the  LP into *suspend mode* by setting a suspend counter and returning (keeping the LP state as it was before the offending event was processed). Typically these can intersect with asserts in LP code, but it is often unclear whether a model error is a programmer error or a result of time warp event ordering.
+1. While the suspend counter is positive, increment upon forward event receipt and decrement upon reverse event receipt. Don't process the received events.
+1. When the suspend counter returns to zero, start processing forward events again as normal.
+1. Report whether an LP is in suspend state at the end of the simulation.
+
+The primary benefit of self-suspend is that it prevents arbitrary changing (or
+destructing) of state based on unexpected messages, leading to a much more
+stable simulation. Additionally, the machinery for self-suspend is easy to
+implement -- steps 2--4 are a few lines of code each. Also, LP-IO can be
+used upon encountering a suspend condition to give error specifics (the reverse
+write would occur in the reverse handler in step 3).
+
+Note that ROSS now has a self-suspend API -- the hand-implementation may still
+be used, but it is preferable to use the ROSS version.
