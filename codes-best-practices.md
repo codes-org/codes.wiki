@@ -177,3 +177,37 @@ issuance (an ack to the client) is based on the completion of more than one
 asynchronous/parallel events (local write on primary server, forwarding write to
 replica server). Further complicating the matter for storage simulations, there
 can be any number of outstanding requests, each waiting on multiple events. 
+
+In ROSS's sequential and conservative parallel modes, the necessary state can
+easily be stored in the LP as a queue of statuses for each set of events,
+enqueuing upon asynchronous event issuances and updating/dequeuing upon each
+completion. Each LP can assign unique IDs to each queue item and propagate the
+IDs through the asynchronous events for lookup purposes. However, in optimistic
+mode we may remove an item from the queue and then be forced to re-insert it
+during reverse computation.
+
+Naively, one could simply never remove queue items, but of course memory will
+quickly be consumed.
+
+An elegant solution to this is to **cache the status state in the event
+structure that causes the dequeue**. ROSS's reverse computation semantics ensures
+that this event will be reversed before the completion events of any of the
+other asynchronous events, allowing us to easily recover the state. Furthermore,
+events are garbage-collected as the GVT, reducing memory management complexity.
+However, this strategy has the disadvantage of increasing event size
+accordingly.
+
+## 3- CODES/ROSS: general tips and tricks
+
+### Initializing the model
+
+There are two conceptual steps to initializing a CODES model - LP registration
+in ROSS and configuration via consulting the CODES configuration file. In older
+versions of models we wrote, these two steps were together. However, it is
+highly suggested to separate these two steps into different functions, with the
+registration occurring before the call to codes_mapping_setup, and
+the configuration occurring after the call. This allows the codes-mapping API
+to be used at configuration time, which is often useful when LPs need to know
+things like LP counts and doing these in the ROSS LP init function would lead
+to unnecessary computation. It is especially useful for configuration schemes
+that require knowledge of LP annotations.
