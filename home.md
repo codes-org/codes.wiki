@@ -12,7 +12,8 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
 
 [Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
-*  [Network workload generation]
+*  [Synthetic network workloads]
+* [DUMPI application traces]
 
 [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
 * [Multi-rail fat tree network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree)
