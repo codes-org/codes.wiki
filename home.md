@@ -33,4 +33,4 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 [Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
 
-* [TODO: Add details on tracking memory consumption ]    
+[TODO: Add details on tracking memory consumption ]    
