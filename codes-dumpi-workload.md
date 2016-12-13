@@ -11,7 +11,7 @@ should be everything up to the rank number. E.g., if the dumpi files are of the
 form "dumpi-YYYY.MM.DD.HH.MM.SS-XXXX.bin", then the input should be
 "dumpi-YYYY.MM.DD.HH.MM.SS-"
 
-## Replaying traces on CODES MPI Simulation Layer (Single Application)
+## Replaying Application Trace on CODES MPI Simulation Layer 
 
 * Download and untar the DUMPI AMG application trace for 216 MPI ranks using the following download link:
 
