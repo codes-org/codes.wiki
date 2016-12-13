@@ -27,4 +27,4 @@ configuration file (Example in config_alloc-upd) will then look like:
 
 5th line: number of ranks for each application.
 
-[TODO: Add details on generating job allocation policies used with multi rail fat tree network]
+**[TODO: Add details on generating job allocation policies used with multi rail fat tree network]**
