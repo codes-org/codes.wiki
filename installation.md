@@ -41,8 +41,8 @@ If using ccmake to configure, don't forget to set `CMAKE_C_COMPILER` and CMAKE_C
 
    ```
 mkdir build
-    cd build
-    ../configure --prefix=/path/to/codes/install CC=mpicc CXX=mpicxx PKG_CONFIG_PATH=/path/to/ross/install/lib/pkgconfig
+cd build
+../configure --prefix=/path/to/codes/install CC=mpicc CXX=mpicxx PKG_CONFIG_PATH=/path/to/ross/install/lib/pkgconfig
 ```
 
    To enable network tracing with dumpi
