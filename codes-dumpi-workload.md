@@ -57,7 +57,8 @@ Allocation options
 1. Random allocation assigns a set of randomly selected network nodes to each job. 
 1. Contiguous allocation assigns a set of contiguous network nodes to the jobs. 
 
-See [TODO] for instructions on how to generate job
+See [generation CODES allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations) 
+for instructions on how to generate job
 allocation file using python. Example allocation files are in
 src/network-workloads/conf/allocation-rand.conf, allocation-cont.conf.
 
@@ -90,7 +91,7 @@ Its default value is 10 ns.
 
 14- If running multiple MPI ranks per node with random allocations, the
 allocation files must also be generated with multiple cores per node. See
-[TODO] for how to generate allocation files that use
+[generating job allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations) for how to generate allocation files that use
 multiple cores per node.
 
 ## Sampling and debugging options  
