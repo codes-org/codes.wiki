@@ -1,15 +1,16 @@
 #  Synthetic traffic with dragonfly network model 
 
-## Traffic patterns supported: uniform random, nearest group and nearest neighbor traffic.
-    * Uniform random traffic: sends messages to a randomly selected destination
+## Traffic patterns supported
+    
+* Uniform random traffic: sends messages to a randomly selected destination
       node. This traffic pattern is uniformly distributed throughout the
       network and gives a better performance with minimal routing as compared
       to non-minimal or adaptive routing.
-    * Nearest group traffic: with minimal routing, it sends traffic to the
+* Nearest group traffic: with minimal routing, it sends traffic to the
       single global channel connecting two groups (it congests the network when
       using minimal routing).  This pattern performs better with non-minimal
       and adaptive routing algorithms.
-    * Nearest neighbor traffic: it sends traffic to the next node, potentially
+* Nearest neighbor traffic: it sends traffic to the next node, potentially
       connected to the same router. 
 
 ## Collecting binned data
