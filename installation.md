@@ -45,17 +45,17 @@ cd build
 ../configure --prefix=/path/to/codes/install CC=mpicc CXX=mpicxx PKG_CONFIG_PATH=/path/to/ross/install/lib/pkgconfig
 ```
 
-   To enable network tracing with dumpi
+To enable network tracing with dumpi
     (http://sst.sandia.gov/about_dumpi.html), use the option
    ` --with-dumpi=/path/to/dumpi/install `with configure.
 
-    NOTE: we only require libundumpi for trace processing. Hence, if building
+NOTE: we only require libundumpi for trace processing. Hence, if building
     dumpi from source you may configure with `--disable-libdumpi `and
    ` --enable-libundumpi` (this is especially useful if you have mpich3, which
     breaks libdumpi's function wrappers through constifying the MPI
     interface).
 
-    For building DUMPI with mpich3 versions and higher, use the following build
+For building DUMPI with mpich3 versions and higher, use the following build
     options:
 
   ```
