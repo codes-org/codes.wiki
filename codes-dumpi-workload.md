@@ -40,7 +40,7 @@ src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf)
    available in the DUMPI directory if there is a mis-match between number of
    network nodes and traces.
 
-10- Running the simulation in optimistic mode 
+* Running the simulation in optimistic mode 
     
 ```
     mpirun -np 4 ./src/network-workloads//model-net-mpi-replay --sync=3
