@@ -12,6 +12,7 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
 
 [Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
+* [I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads)
 *  [Synthetic network workloads]
 * [DUMPI application traces]
 
