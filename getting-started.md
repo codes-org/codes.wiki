@@ -7,8 +7,9 @@ https://lists.mcs.anl.gov/mailman/listinfo/codes-ross-users
 
 * main site: http://www.mcs.anl.gov/projects/codes/ 
 * repositories:
-  * "base" (this repository): git.mcs.anl.gov:radix/codes-base
-  * codes-net (networking component of CODES): git.mcs.anl.gov:radix/codes-net
+   * git.mcs.anl.gov:radix/codes (network/storage models, I/O network workloads, base configuration etc.)
+   * git@xgitlab.cels.anl.gov:codes/codes-storage-server.git (Burst buffer model)
+   * git@xgitlab.cels.anl.gov:codes/codes-workflow.git (High Energy Physics and Bioinformatics (MG-RAST) workflow simulations)
 * bug tracking: https://trac.mcs.anl.gov/projects/CODES
 
 ### ROSS
