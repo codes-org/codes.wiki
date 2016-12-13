@@ -137,3 +137,43 @@ write would occur in the reverse handler in step 3).
 
 Note that ROSS now has a self-suspend API -- the hand-implementation may still
 be used, but it is preferable to use the ROSS version.
+
+### Stash data needed for reverse computation within event structures
+
+Writing discrete-event simulations will necessarily involve *destructive* operations, which, in the view of an optimistic simulation, are operations in which the information needed for rollback is no longer available. Destructive operations include:
+* Re-assignment of a variable (losing the original value)
+* Most floating point operations. Floating-point math is not associative and rounding errors cause issues such as `a+b-b != a`, which need to be considered when making a simulation that involves floating-point math.
+* free'ing data.
+
+One nice property of events is that the data in an event structure will stick
+around until GVT sweeps by and the event is guaranteed to be no longer needed.
+Hence, one strategy for rolling back destructive operations is to stash the
+original values in the event structures causing the destruction, and restoring
+them upon rollback. The primary downside of this is that event structure size
+increases, which increases ROSS-related overheads (manipulating event-related
+data structures and sending events to other processes).
+
+### Prefer static to dynamic memory in LP state
+
+In many cases (such as implementing data structures like queues and stacks), an
+LP will want to malloc memory within in an event and free it within another.
+This is discouraged for the time being. Once a piece of data is freed, it
+cannot be recovered upon rollback later on. If your data structures being
+allocated are simple and relatively small, you can put the data to be freed
+directly into the event structure then free the original copy, though it will
+increase the event structure size for the LP accordingly.
+
+In the future, optimistic-mode-aware free lists may be provided by ROSS that
+will mitigate this problem. At the moment, a manual implementation of this is
+provided in codes by codes/rc-stack.h (see tests/rc-stack-test.c for a
+simple demonstration).
+
+### Handling non-trivial event dependencies: queuing example
+
+In storage system simulations, it will often be the case that clients, servers,
+or both issue multiple asynchronous (parallel) operations, performing some
+action upon the completion of them. More generally, the problem is: an event
+issuance (an ack to the client) is based on the completion of more than one
+asynchronous/parallel events (local write on primary server, forwarding write to
+replica server). Further complicating the matter for storage simulations, there
+can be any number of outstanding requests, each waiting on multiple events. 
