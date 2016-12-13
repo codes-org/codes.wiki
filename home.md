@@ -26,4 +26,4 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 [CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
 
-[Best practices for developing CODES models]
+[Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
