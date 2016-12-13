@@ -120,8 +120,8 @@ ROSS optimistic mode:
 
 ## Running dragonfly model with DUMPI application traces
 
-- codes-base needs to be configured with DUMPI. See
-  [installation guide](https://xgitlab.cels.anl.gov/codes/codes/wikis/installation) on how to configure codes-base with DUMPI
+- codes needs to be configured with DUMPI. See
+  [installation guide](https://xgitlab.cels.anl.gov/codes/codes/wikis/installation) on how to configure codes with DUMPI
 
 ## Performance optimization tips for ROSS dragonfly model
 - For large-scale dragonfly runs, the model has significant speedup in optimistic mode than the conservative mode.
