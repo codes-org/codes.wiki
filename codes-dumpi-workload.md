@@ -70,3 +70,37 @@ src/network-workloads/conf/allocation-rand.conf, allocation-cont.conf.
 --workload_type="dumpi" --
 ../src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf 
 ```
+* To run in optimistic mode:
+
+```
+mpirun -np 4 ./src/network-workloads//model-net-mpi-replay --sync=3
+--workload_conf_file=../src/network-workloads/workloads.conf --alloc_file=allocation.conf
+--workload_type="dumpi" --
+../src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf
+```
+
+##  Running multiple MPI ranks (or cores) mapped to a compute node 
+13- Update the config file to have multiple core/proc LPs mapped on to a
+model-net LP. See example config file in:
+`src/network-workloads/conf/modelnet-mpi-test-dfly-mul-cores.conf`
+
+The overhead to send a message to the same node can be configured through the 
+self_msg_overhead parameter in the config file (units are nanosecs). 
+Its default value is 10 ns.
+
+14- If running multiple MPI ranks per node with random allocations, the
+allocation files must also be generated with multiple cores per node. See
+[TODO] for how to generate allocation files that use
+multiple cores per node.
+
+## Sampling and debugging options  
+
+Runtime options can be used to enable time-stepped series data of simulation
+with multiple workloads:
+
+--enable_sampling = 1 [Enables sampling of network & workload statistics after a specific simulated interval.
+Default sampling interval is 5 millisec and default sampling end time is 3
+secs. These values can be adjusted at runtime using --sampling_interval and
+--sampling_end_time options.]
+
+--lp-io-dir-dir-name [Turns on end of simulation statistics for dragonfly network model]
