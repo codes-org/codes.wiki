@@ -10,7 +10,7 @@ components to be more modular and easier to reuse across CODES models.
 ROSS does not dictate the units to be used in simulation timestamps.
 The tw_stime type could represent any time unit
 (e.g. days, hours, seconds, nanoseconds, etc.).  When building CODES
-models you should** always treat timestamps as double precision floating
+models you should **always treat timestamps as double precision floating
 point numbers representing nanoseconds**, however.
 All components within a model must agree on the time units in order to
 advance simulation time consistently.  Several common utilities in the
