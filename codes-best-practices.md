@@ -224,7 +224,7 @@ effective usage of it:
 
 *  Use LP-specific options in the CODES configuration file to drive specific options for output within the LP.
 
-### Avoiding event timestamp ties}
+### Avoiding event timestamp ties
 
 Event timestamp ties in ROSS occur when two or more events have the same
 timestamp. These have a variety of unintended consequences, most significant of
@@ -239,3 +239,27 @@ to its locally attached network card). It is tempting to use a timestamp of 0,
 but this would cause timestamp ties in ROSS. Use of codes_local_latency for
 timing of local event transitions in this case can be thought of as bus
 overhead or context switch overhead.
+
+### Organizing event structures
+
+Since a single event structure contains data for all of the different types of
+events processed by the LP, use a type enum + unions (otherwise known as a
+"tagged struct") as an organizational strategy. Keeps the event size down and
+makes it a little clearer what variables are used by which event types.
+
+### Validating across simulation modes
+
+During development, you should do test runs with serial, parallel conservative,
+and parallel optimistic runs to make sure that you get consistent results.
+These modes stress different aspects of the model.
+
+### How to complete a simulation
+
+Most core ROSS examples are design to intentionally hit
+the end timestamp for the simulation (i.e. they are modeling a continuous,
+steady state system). This isn't necessarily true for other models. Quite
+simply, set g_tw_ts_end to an arbitrary large number when running simulations
+that have a well-defined end-point in terms of events processed. 
+
+Within the LP finalize function, do not call tw_now. The time returned may not
+be consistent in the case of an optimistic simulation.
