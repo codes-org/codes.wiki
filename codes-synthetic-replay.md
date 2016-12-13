@@ -41,7 +41,7 @@ ROSS optimistic mode:
 ```
 mpirun -np 4 ./install/bin/model-net-synthetic --sync=3 --traffic=1
 --lp-io-dir=mn_synthetic --lp-io-use-suffix=1  --arrival_time=1000.0 --
-../src/network-workloads/conf/modelnet-synthetic-dragonfly.conf 
+src/network-workloads/conf/modelnet-synthetic-dragonfly.conf 
 
 ```
 ROSS serial mode:
@@ -49,7 +49,7 @@ ROSS serial mode:
 ```
 ./install/bin/model-net-synthetic --sync=1 --traffic=1
 --lp-io-dir=mn_synthetic --lp-io-use-suffix=1  --arrival_time=1000.0 --
-../src/network-workloads/conf/modelnet-synthetic-dragonfly.conf 
+src/network-workloads/conf/modelnet-synthetic-dragonfly.conf 
 
 ```
 options:
