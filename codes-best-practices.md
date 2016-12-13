@@ -1,6 +1,6 @@
 # CODES Best Practices
 
-## CODES: modularizing models
+## 1- CODES: modularizing models
 
 This section covers some of the basic principles of how to organize model
 components to be more modular and easier to reuse across CODES models.
@@ -87,7 +87,7 @@ headers.  If the definitions are placed in a header then it makes it
 possible for those event and state structs to be used as an ad-hoc interface
 between LPs of different types.
 
-## Coping with time warp / reverse computation
+## 2- Coping with time warp / reverse computation
 
 Time warp and ROSS's reverse computation mechanism, while vital to providing
 scalable simulation performance, also complicates model development and
