@@ -277,8 +277,8 @@ be consistent in the case of an optimistic simulation.
 *  add a small amount of time "noise" to events to prevent ties
 
 *  prefer more and smaller events to fewer and larger events
-        1. simplifies individual event processing
-       1.   ROSS uses bounded event structure size in communication, so smaller bound ->  less communication overhead
+        1.  Simplifies individual event processing
+       1.  ROSS uses bounded event structure size in communication, so smaller bound ->  less communication overhead
 
 *  prefer placing state in event structure to LP state structure since it simplifies reverse computation -- less persistent state.Tradeoff with previous point - consider efficiency vs.\ complexity
 
