@@ -104,3 +104,5 @@ secs. These values can be adjusted at runtime using --sampling_interval and
 --sampling_end_time options.]
 
 --**lp-io-dir-dir-name** [Turns on end of simulation statistics for dragonfly network model]
+
+NOTE: Each network model has information on how to run it with DUMPI Traces. For details, see [CODES network models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
