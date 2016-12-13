@@ -14,7 +14,8 @@
       connected to the same router. 
 
 ## Collecting binned data
-    - The modelnet_enable_sampling function takes a sampling interval "t" and
+    
+ The modelnet_enable_sampling function takes a sampling interval "t" and
       an end time in nanosecs. Over this end time, dragonfly model will collect compute
       node and router samples after every "t" simulated nanoseconds. The
       names of the sampling output files can be specified in the config file using
