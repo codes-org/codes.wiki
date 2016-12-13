@@ -266,12 +266,6 @@ be consistent in the case of an optimistic simulation.
 
 ## 4- Best practices quick reference
 
-NOTE: these may be integrated with the remaining notes or used as a summary of
-section(s).
-
-### ROSS simulation development
-
-
 *  prefer fine-grained, simple LPs to coarse-grained, complex LPs
 1. can simplify both LP state and reverse computation implementation
 1. ROSS is very good at event processing, likely small difference in performance
@@ -297,3 +291,4 @@ section(s).
 *  stash data from destructive operations (floating point computations, freed data, re-assigned variables) in the event structure causing the destruction)
 
 * prefer static memory in LP states to dynamic memory
+
