@@ -1,4 +1,4 @@
-Installation Guide
+# Installation Guide
 -----------------
 
 0 - Checkout, build, and install the trunk version of ROSS
@@ -71,8 +71,8 @@ For building DUMPI with mpich3 versions and higher, use the following build
     `<DARSHAN_PREFIX>/lib/pkgconfig` to your PKG_CONFIG_PATH environment
     variable before calling configure.
 
-Machine-specific configurations:
-----------------
+## Machine-specific configurations:
+
 - Fusion (ANL): add the following keys to your ~/.soft file and run "resoft"
   prior to following the steps described in this file:
 
@@ -83,16 +83,16 @@ Machine-specific configurations:
   +cmake
 ```
 
-Notes on using the clang static analyzer
------------------
+## Notes on using the clang static analyzer
+
 - follow steps 0-2 as shown above, with one exception:
   - add the following argument to configure:
    ` CFLAGS=-I<path_to_your_mpi_include_directory>`
 - edit Makefile, and delete the "CC = mpicc" (or similar) line
 - run "scan-build --use-cc=mpicc make"
 
-Notes on using uncrustify
------------------
+## Notes on using uncrustify
+
 - version 0.61 is required
 - build/install uncrustify from your favorite distro (0.61), OR download from
   https://github.com/bengardner/uncrustify and build from source
