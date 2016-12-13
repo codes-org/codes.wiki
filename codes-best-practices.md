@@ -211,3 +211,31 @@ to be used at configuration time, which is often useful when LPs need to know
 things like LP counts and doing these in the ROSS LP init function would lead
 to unnecessary computation. It is especially useful for configuration schemes
 that require knowledge of LP annotations.
+
+### LP-IO usage
+
+LP-IO is a simple and useful optimistic-aware IO utility for optimistic
+simulations. Based on our usage, we have the following recommendations for
+effective usage of it:
+ 
+*  Use the command-line to configure turning IO on and off in its entirety, and to specify where the output should be placed. Suggested options:
+--lp-io-dir=DIR -- use DIR as the output directory - absence of the option indicates no LP-IO output.
+--lp-io-use-suffix=DUMMY -- add the PID of the root rank to the directory name to avoid clashes between multiple runs. If not specified, then the DIR option will be exactly used, possibly leading to an error/exit. The dummy argument is due to a ROSS limitation of not allowing flag -style options (options with no arguments.
+
+*  Use LP-specific options in the CODES configuration file to drive specific options for output within the LP.
+
+### Avoiding event timestamp ties}
+
+Event timestamp ties in ROSS occur when two or more events have the same
+timestamp. These have a variety of unintended consequences, most significant of
+which is hampering both reproducability and determinism in simulations. To
+avoid this, use codes_local_latency for events with small or zero time deltas
+to add some random noise. codes_local_latency must be reversed, so use
+codes_local_latency_reverse in reverse event handlers.
+
+One example of this usage is exchanging events between LPs without really
+consuming significant time (for example, to transfer information from a server
+to its locally attached network card). It is tempting to use a timestamp of 0,
+but this would cause timestamp ties in ROSS. Use of codes_local_latency for
+timing of local event transitions in this case can be thought of as bus
+overhead or context switch overhead.
