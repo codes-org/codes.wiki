@@ -7,30 +7,30 @@ Our simulations build upon the Rensselaer Optimistic Simulation System (ROSS), a
 The CODES project is a collaboration between the Mathematics and Computer Science department at Argonne National Laboratory and Rensselaer Polytechnic Institute. We collaborate with researchers at University of California at Davis to come up with novel methods for analysis and visualizations of large-scale event driven simulations. We also collaborate with Lawrence Livermore National Laboratory for modeling HPC interconnect systems.
 
 ## Links
-[Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
+* [Installation Guide] (https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
 
-[CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
+* [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
 
-[Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
+* [Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
 
-[Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
-* [I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads)
-*  [Synthetic network workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-synthetic-replay)
-* [DUMPI application traces](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dumpi-workload)
+* [Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
+  * [I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads)
+  *  [Synthetic network workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-synthetic-replay)
+  * [DUMPI application traces](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dumpi-workload)
 
-[CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
-* [Multi-rail fat tree network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree)
-* [Dragonfly network model (Dally style)] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
-* [Dragonfly network model (Cray style)] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly)
-* [Torus network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-torus)
-* [Slim fly network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-slimfly)
-* [LogGP network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
-* [Simple-net/SimpleP2P network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-simplenet)
+* [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
+   * [Multi-rail fat tree network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree)
+   * [Dragonfly network model (Dally style)] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
+   * [Dragonfly network model (Cray style)] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly)
+   * [Torus network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-torus)
+  * [Slim fly network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-slimfly)
+  * [LogGP network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
+   * [Simple-net/SimpleP2P network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-simplenet)
 
-[Storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
+* [Storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
 
-[Generating job allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations)
+* [Generating job allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations)
 
-[CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
+* [CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
 
-[TODO: Add details on tracking memory consumption ]    
+* [TODO: Add details on tracking memory consumption ]    
