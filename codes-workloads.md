@@ -24,7 +24,7 @@ usage can be seen in tests/jobmap-test.c and, for the list allocation method,
 in tests/conf/jobmap-test-list.conf. Note that only the DUMPI trace generator
 has been tested using this interface at this time.
 
-### LP-IO
+## LP-IO
 
 LP-IO is a set of simple reverse-computation-aware routines for conditionally
 outputting data on a per-LP basis. As the focus is on convenient, small-scale
