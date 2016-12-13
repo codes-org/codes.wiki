@@ -1,4 +1,4 @@
-# Replaying DUMPI Traces
+# Replaying Application Traces on Network Models
 
 Our primary network workload generator is via the DUMPI tool
 (http://sst.sandia.gov/about_dumpi.html). DUMPI collects and reads events from
