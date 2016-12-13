@@ -50,4 +50,25 @@ src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf)
     -- src/network-workloads//conf/modelnet-mpi-test-dfly-amg-216.conf 
 ```
 
+--- RUNNING MPI SIMULATION LAYER WITH MULTIPLE WORKLOADS --------
+* Generate job allocation file (random or contiguous) using python scripts.
 
+Allocation options 
+- Random allocation assigns a set of randomly selected network nodes to each
+job. 
+- Contiguous allocation assigns a set of contiguous network nodes to the
+jobs. 
+
+See [TODO] for instructions on how to generate job
+allocation file using python. Example allocation files are in
+src/network-workloads/conf/allocation-rand.conf, allocation-cont.conf.
+
+* Run the simulation with multiple job allocations
+
+```
+./src/network-workloads//model-net-mpi-replay --sync=1
+--workload_conf_file=../src/network-workloads/workloads.conf
+--alloc_file=../src/network-workloads/conf/allocation-rand.conf
+--workload_type="dumpi" --
+../src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf 
+```
