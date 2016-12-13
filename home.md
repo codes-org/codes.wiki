@@ -11,6 +11,8 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 [CODES/ROSS resources] (https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
 
+[Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
+
 [Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
 * [I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads)
 *  [Synthetic network workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-synthetic-replay)
@@ -30,7 +32,5 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 [Generating job allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations)
 
 [CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
-
-[Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
 
 [TODO: Add details on tracking memory consumption ]    
