@@ -39,7 +39,7 @@ An example utility that reads the binary files and translates it into
 ROSS optimistic mode:
 
 ```
-mpirun -np 4 ./bin/model-net-synthetic --sync=3 --traffic=1
+mpirun -np 4 ./install/bin/model-net-synthetic --sync=3 --traffic=1
 --lp-io-dir=mn_synthetic --lp-io-use-suffix=1  --arrival_time=1000.0 --
 ../src/network-workloads/conf/modelnet-synthetic-dragonfly.conf 
 
@@ -47,7 +47,7 @@ mpirun -np 4 ./bin/model-net-synthetic --sync=3 --traffic=1
 ROSS serial mode:
 
 ```
-./bin/model-net-synthetic --sync=1 --traffic=1
+./install/bin/model-net-synthetic --sync=1 --traffic=1
 --lp-io-dir=mn_synthetic --lp-io-use-suffix=1  --arrival_time=1000.0 --
 ../src/network-workloads/conf/modelnet-synthetic-dragonfly.conf 
 
@@ -111,7 +111,7 @@ average number of hops traversed by the receiving packets.
 ROSS optimistic mode:
 
 ```
-mpirun -n 4 src/network-workloads/model-net-synthetic-slimfly --sync=3 --traffic=1 
+mpirun -n 4 ./install/bin/model-net-synthetic-slimfly --sync=3 --traffic=1 
 --lp-io-dir=mn_synthetic --lp-io-use-suffix=1
 --load=0.95 -- ../../jenkins/codes/src/network-workloads/conf/modelnet-synthetic-slimfly-min.conf
 
@@ -120,7 +120,7 @@ mpirun -n 4 src/network-workloads/model-net-synthetic-slimfly --sync=3 --traffic
 ROSS serial mode:
 
 ```
-./src/network-workloads/model-net-synthetic-slimfly --sync=1 --traffic=1 
+./install/bin/model-net-synthetic-slimfly --sync=1 --traffic=1 
 --lp-io-dir=mn_synthetic --lp-io-use-suffix=1
 --load=0.95 -- ../src/network-workloads/conf/modelnet-synthetic-slimfly-min.conf
 
