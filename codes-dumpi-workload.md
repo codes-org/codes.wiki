@@ -54,10 +54,8 @@ src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf)
 * Generate job allocation file (random or contiguous) using python scripts.
 
 Allocation options 
-- Random allocation assigns a set of randomly selected network nodes to each
-job. 
-- Contiguous allocation assigns a set of contiguous network nodes to the
-jobs. 
+1. Random allocation assigns a set of randomly selected network nodes to each job. 
+1. Contiguous allocation assigns a set of contiguous network nodes to the jobs. 
 
 See [TODO] for instructions on how to generate job
 allocation file using python. Example allocation files are in
