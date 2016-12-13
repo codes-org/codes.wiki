@@ -109,3 +109,4 @@ patch -p1 < $P_PATH/lft.patch
 chmod +x post_process_*
 chmod +x create_static_lft.sh 
 ```
+**[TODO: Add details on how to enable multiple rails in fat tree model]**
