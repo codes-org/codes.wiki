@@ -19,16 +19,13 @@ working from the CODES master branches, use the ROSS master branch.
     make -j 3
     make install
 ```
+the result should be that the latest version of ROSS is installed in the ROSS/install/ directory>
 
-    <the result should be that the latest version of ROSS is installed in the
-    ROSS/install/ directory>
-
-    For more details on installing ROSS, go to
+For more details on installing ROSS, go to
 
 ` https://github.com/carothersc/ROSS/blob/master/README.md `
 
-    If using ccmake to configure, don't forget to set `CMAKE_C_COMPILER` and
-    CMAKE_CXX_COMPILER to mpicc/mpicxx
+If using ccmake to configure, don't forget to set `CMAKE_C_COMPILER` and CMAKE_CXX_COMPILER to mpicc/mpicxx
 
 1 - If you are building CODES directly from the repository, run
 
