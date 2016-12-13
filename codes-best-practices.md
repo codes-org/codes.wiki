@@ -264,7 +264,7 @@ that have a well-defined end-point in terms of events processed.
 Within the LP finalize function, do not call tw_now. The time returned may not
 be consistent in the case of an optimistic simulation.
 
-## Best practices quick reference
+## 4- Best practices quick reference
 
 NOTE: these may be integrated with the remaining notes or used as a summary of
 section(s).
@@ -291,3 +291,9 @@ section(s).
 *  try to implement event processing with only LP-local information since reverse computation with collective knowledge is difficult
 
 *  separate ROSS registration from LP configuration functionality
+
+*  use self-suspend liberally
+
+*  stash data from destructive operations (floating point computations, freed data, re-assigned variables) in the event structure causing the destruction)
+
+* prefer static memory in LP states to dynamic memory
