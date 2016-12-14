@@ -61,7 +61,7 @@ For building DUMPI with mpich3 versions and higher, use the following build
   ```
  CFLAGS="-DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1"
 ./bootstrap.sh    
-./configure --enable-libdumpi --prefix=$INSTALL_PATH
+./configure --enable-libdumpi CC=mpicc --prefix=$INSTALL_PATH
 
 ```
 4- Use the --with-darshan argument to configure to enable the optional
