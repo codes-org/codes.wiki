@@ -54,8 +54,8 @@ PARAMS="--sync=1 \
         --lp-io-dir=$OUTPUT_DIR \
         --lp-io-use-suffix=1 \
         --workload_type=dumpi \
-        --alloc_file=alloc.conf" \
-        --cortex-file=$PYTHON_MOD
+        --alloc_file=alloc.conf  \
+        --cortex-file=$PYTHON_MOD"
 
 CONFIG="config.conf"
 
