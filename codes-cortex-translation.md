@@ -8,7 +8,7 @@ Create a folder "runs" from which you will execute your experiments.
 In this folder, create a subfolder "traces", and uncompress a set of DUMPI traces in a subfolder of "traces".
 For instance, runs/traces/neurones will contain your set of DUMPI traces.
 
-### Preparing configuration files:
+### Preparing configuration files
 
 Copy the file $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf as config.conf
 in your runs folder (or another network configuration file -- this one is the one that was used for testing).
@@ -29,7 +29,7 @@ do
 done
 ```
 
-### Run your experiment:
+### Run your experiment
 
 The following script should help you automatize the run:
 
