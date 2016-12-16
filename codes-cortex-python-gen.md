@@ -8,7 +8,7 @@ If you want to generate the MPI events from a Python script instead of reading t
 Follow the same procedure as [here](codes-cortex-translation) (don't use the bash script to generate
 the allocation file since you don't have traces to work with. Generate the allocation file manually.)
 
-## Prepare a Python script to generate the MPI events 
+### Prepare a Python script to generate the MPI events 
 
 An example of such a script:
 
