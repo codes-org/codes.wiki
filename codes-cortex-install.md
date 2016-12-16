@@ -64,7 +64,7 @@ cd ../..
 ```
 NOTE: if you don't want Python, remove the definitions of BOOST_ROOT and PYTHON_ROOT in the call to cmake.
 
-### installing ROSS
+### Installing ROSS
 
 ```bash
 git clone https://github.com/carothersc/ROSS.git
