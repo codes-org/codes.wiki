@@ -5,14 +5,15 @@ This page describes the step-by-step process to compile CODES and its dependenci
 ## Installing DUMPI (mandatory)
 
 ```bash
-        git clone https://github.com/sstsimulator/sst-dumpi.git
-        mv sst-dumpi dumpi
-        cd dumpi
-        ./bootstrap.sh
-        mkdir build
-        cd build
-        ../configure --disable-libdumpi --enable-libundumpi --prefix=$HOME/CODES/install/dumpi
-        make
-        make install
-        cd ../..
+cd $HOME/CODES
+git clone https://github.com/sstsimulator/sst-dumpi.git
+mv sst-dumpi dumpi
+cd dumpi
+./bootstrap.sh
+mkdir build
+cd build
+../configure --disable-libdumpi --enable-libundumpi --prefix=$HOME/CODES/install/dumpi
+make
+make install
+cd ../..
 ```
