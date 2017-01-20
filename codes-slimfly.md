@@ -134,6 +134,11 @@ ROSS optimistic mode:
 
 `mpirun -np 8 tests/modelnet-test --sync=3 -- tests/conf/modelnet-test-slimfly.conf`
 
+## Running dragonfly model with DUMPI application traces
+
+- codes needs to be configured with DUMPI. See
+  [installation guide](https://xgitlab.cels.anl.gov/codes/codes/wikis/installation) on how to configure codes with DUMPI
+
 ## Performance optimization tips for ROSS slim fly model
 - For large-scale slim fly runs, the model has significant speedup in optimistic mode than the conservative mode.
 - For running large-scale synthetic traffic workloads, see 
