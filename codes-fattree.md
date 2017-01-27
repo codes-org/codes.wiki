@@ -58,7 +58,10 @@ with 'fattree_switch' many switch LPs per level.
 | ft_type      | Number of sets of the given LPGROUP          | 0 or 1  | type 0 currently only supports Nl=3, 0:pruned, 1:standard    |
 | num_levels   | Number of server workload LPs per repetition | 2 or 3 | num_levels = Nl |
 | switch_count | Number of switches per each edge and aggregate level | Ne
-| switch_radix | Number of ports per switch                   | k
+| switch_radix | Number of ports per switch                   | k |
+| routing         | Intra-rail routing algorithm | {adaptive, static} |
+| terminal_radix | Number of rails connected to each terminal | User selected | only supported on fattree-multirail branch |
+| rail_routing | Inter-rail injection policy | {adaptive, random} | only supported on fattree-multirail branch |
 
 ## Pruned Fat-Tree (ft_type=0)
 The pruned ft_type starts with the standard full fat tree and then removes pods and adjusts core-aggregate switch connections
@@ -69,6 +72,13 @@ then each pod connects to (k/2)*(k/2) terminals. Therefore, the number of pods n
 N-many terminals using the pruned ft_type is Np = ceil(N/[(k/2)*(k/2)]). So the config file
 should have "repetitions" = "switch_count" = Ne = Np*(k/2).
 
+## Multiple Rails
+The fattree-multirail branch supports multi-rail fat-tree networks. Multi-rail networks can be deployed to utilize multiple network interface
+cards (NICs) to gain access to additional network planes.
+We assume that each network plane has the same fat-tree topology construction/layout.
+All rails, and their corresponding planes, are independent of one another.
+Furthermore, an additional rail injection layer is needed to distribute
+the traffic from the terminals across the available rails. Currently, "adaptive" and "random" methods are available. Adaptive senses rail congestion on the terminals and routes along the rail with less congestion. In the case of ties, the first rail is selected. Random selects the rail from a uniform distribution.
 
 ## Supported configuration parameters:
 
@@ -82,7 +92,6 @@ should have "repetitions" = "switch_count" = Ne = Np*(k/2).
 * vc_size : size of switch VCs in bytes
 * cn_vc_size : size of VC between NIC and switch in bytes
 * link_bandwidth, cn_bandwidth : in GB/s
-* routing : {adaptive, static}
 
 ## Enabling static routing
 If static routing is chosen, two more PARAMS must be provided:
