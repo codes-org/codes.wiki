@@ -23,29 +23,51 @@ PARAMS
 }
 
 ```
-The first section, MODELNET_GRP specifies the LP types, number of LPs per type and their
+The first section, MODELNET_GRP specifies the LP types, the number of LPs per type, and their
 configuration. In the above case, there are 12 repetitions of 4 server LPs, 4 fat tree
-network node/terminal LPs and 3 fat tree switch LPs. Each repetition represents a leaf
-level switch, nodes connected to it, and higher level switches that may be needed to 
-construct the fat-tree. The 'fattree_switch' parameter indicates there are 3 levels 
-to this fat tree and each repitition will have one switch from each level. This 
+network node/terminal LPs and 3 fat-tree switch LPs. Each repetition represents a leaf
+level switch, nodes connected to it, and higher level switches that may be needed to
+construct the fat-tree. The 'fattree_switch' parameter indicates there are 3 levels
+to this fat tree and each repetition will have one switch from each level. This
 configuration will create a total of (fattree_switch)*repetitions=12*3=36 switch LPs,
 with 'fattree_switch' many switch LPs per level.
 
-* modelnet_fattree = radix of switch/2
-* fattree_switch = number of levels in the fattree (2 or 3)
-* ft_type:
-0: Custom- ("Pruned" Fat Tree)
-1: Standard Full Fat Tree
+## Fat-Tree Construction/Layout Variables
+| Variable | Description | Calculation |
+| :----    | :----       | :----       |
+| k        | Switch Radix | User selected |
+| N        | Number of terminals | User selected |
+| Nl       | Number of levels of switches | User selected |
+| Ns       | Number of switches per pod | k/2 |
+| Np       | Number of pods | ceil( N/[ Ns*( k/2 ) ] ) |
+| Ne       | Number of edge switches | Np * Ns |
+| Na       | Number of aggregate switches | Ne |
+| Nc       | Number of core switches | ceil{ [ Ns*( k/2 ) ] / floor( k/Np ) } |
+| Lr       | Number of link repetitions between any core and aggregate level switch | floor( k/Np )
 
-The Custom- ft_type is simply a pruned standard full fat tree. This layout type starts
-with the standard full fat tree and then removes pods and adjusts L1-L2 switch connections
+## Config File Variables
+| MODELNET_GRP     | Description 					              | Value   | Note |
+| :-------         | :---                                         | :---    | :--- |
+| repetitions      | Number of sets of the given LPGROUP          | Ne      |      |
+| server 		   | Number of server workload LPs per repetition | m*( k/2 ) | m is number of servers per terminal |
+| modelnet_fattree | Number of terminal LPs per repetition        | k/2
+| fattree_switch   | Number of switches LPs per repetition        | k/2
+
+| PARAMS       | Description 					              | Value   | Note |
+| :-------     | :---                                         | :---    | :--- |
+| ft_type      | Number of sets of the given LPGROUP          | 0 or 1  | type 0 currently only supports Nl=3, 0:pruned, 1:standard    |
+| num_levels   | Number of server workload LPs per repetition | 2 or 3 | num_levels = Nl |
+| switch_count | Number of switches per each edge and aggregate level | Ne
+| switch_radix | Number of ports per switch                   | k
+
+The pruned ft_type starts with the standard full fat tree and then removes pods and adjusts core-aggregate switch connections
 as needed to drop the total node/terminal count in the system. This approach still maintains
 full bisection bandwidth. Knowing a full standard fat tree uses k pods of k/2 switches per
-pod (k/2 L1 switches and k/2 L0 switches) and each switch in L0 connects to k/2 terminals,
+pod (k/2 aggregate switches and k/2 edge switches) and each edge switch connects to k/2 terminals,
 then each pod connects to (k/2)*(k/2) terminals. Therefore, the number of pods needed to get
-N-many terminals using the Custom- ft_type is Np = ceil(N/[(k/2)*(k/2)]). So the config file
-should have "repetitions" = "switch_count" = Np*(k/2).
+N-many terminals using the pruned ft_type is Np = ceil(N/[(k/2)*(k/2)]). So the config file
+should have "repetitions" = "switch_count" = Ne = Np*(k/2).
+
 
 ## Supported configuration parameters:
 
