@@ -72,6 +72,19 @@ then each pod connects to (k/2)*(k/2) terminals. Therefore, the number of pods n
 N-many terminals using the pruned ft_type is Np = ceil(N/[(k/2)*(k/2)]). So the config file
 should have "repetitions" = "switch_count" = Ne = Np*(k/2).
 
+## Standard Full Fat-Tree (ft_type=1)
+The fat-tree layout is composed of typically two or three switch
+levels, where all switches
+have as many uplinks as downlinks.
+Hence, for a given radix of k, each switch will have k/2 links to
+switches in upper levels and k/2 links to switches or compute
+nodes in lower levels. For cost-saving purposes, the core level uses half the number of switches with k
+downlinks each. Having an equal number of links in both directions allows
+each node to communicate via a unique
+path in the network. Theoretically, this results in the full-bisection bandwidth,
+making the fat-tree a popular choice for modern HPC and data center
+networks.
+
 ## Multiple Rails
 The fattree-multirail branch supports multi-rail fat-tree networks. Multi-rail networks can be deployed to utilize multiple network interface
 cards (NICs) to gain access to additional network planes.
