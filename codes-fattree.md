@@ -51,7 +51,7 @@ with 'fattree_switch' many switch LPs per level.
 | repetitions      | Number of sets of the given LPGROUP          | Ne      |      |
 | server 		   | Number of server workload LPs per repetition | m*( k/2 ) | m is number of servers per terminal |
 | modelnet_fattree | Number of terminal LPs per repetition        | k/2
-| fattree_switch   | Number of switches LPs per repetition        | k/2
+| fattree_switch   | Number of switch LPs per repetition        | k/2
 
 | PARAMS       | Description 					              | Value   | Note |
 | :-------     | :---                                         | :---    | :--- |
