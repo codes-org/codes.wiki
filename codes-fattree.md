@@ -60,6 +60,7 @@ with 'fattree_switch' many switch LPs per level.
 | switch_count | Number of switches per each edge and aggregate level | Ne
 | switch_radix | Number of ports per switch                   | k
 
+## Pruned Fat-Tree (ft_type=0)
 The pruned ft_type starts with the standard full fat tree and then removes pods and adjusts core-aggregate switch connections
 as needed to drop the total node/terminal count in the system. This approach still maintains
 full bisection bandwidth. Knowing a full standard fat tree uses k pods of k/2 switches per
