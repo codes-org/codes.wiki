@@ -21,7 +21,6 @@ PARAMS
     switch_radix="8";
     ....
 }
-
 ```
 The first section, MODELNET_GRP specifies the LP types, the number of LPs per type, and their
 configuration. In the above case, there are 12 repetitions of 4 server LPs, 4 fat tree
@@ -146,7 +145,6 @@ wget https://www.openfabrics.org/downloads/management/libibumad-1.3.10.2.tar.gz
 mv libibumad-1.3.10.2.tar.gz libibumad.tar.gz
 patch -p1 < $P_PATH/fts.patch
 ./simuate.py -s
-
 ```
 2. Add LFT creating scripts to the fall-in-place toolchain.
 
