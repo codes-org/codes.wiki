@@ -84,6 +84,7 @@ each node to communicate via a unique
 path in the network. Theoretically, this results in the full-bisection bandwidth,
 making the fat-tree a popular choice for modern HPC and data center
 networks.
+[full-fat-tree-k8.pdf](/uploads/1c0d65234ffba2b6c8c12f9fa8ca79b7/full-fat-tree-k8.pdf)
 
 ## Multiple Rails
 The fattree-multirail branch supports multi-rail fat-tree networks. Multi-rail networks can be deployed to utilize multiple network interface
