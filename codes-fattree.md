@@ -71,7 +71,7 @@ pod (k/2 aggregate switches and k/2 edge switches) and each edge switch connects
 then each pod connects to (k/2)*(k/2) terminals. Therefore, the number of pods needed to get
 N-many terminals using the pruned ft_type is Np = ceil(N/[(k/2)*(k/2)]). So the config file
 should have "repetitions" = "switch_count" = Ne = Np*(k/2).
-![Pruned Fat-Tree k8.pdf](/uploads/32114b136b65ef29759239144b1a5c26/pruned-fat-tree-k8-labeled.png"Pruned Fat-Tree k=8")
+![Pruned Fat-Tree k8.png](/uploads/32114b136b65ef29759239144b1a5c26/pruned-fat-tree-k8-labeled.png "Pruned Fat-Tree k=8")
 
 ## Standard Full Fat-Tree (ft_type=1)
 The fat-tree layout is composed of typically two or three switch
@@ -85,7 +85,7 @@ each node to communicate via a unique
 path in the network. Theoretically, this results in the full-bisection bandwidth,
 making the fat-tree a popular choice for modern HPC and data center
 networks.
-![Standard Full Fat-Tree k8.pdf](/uploads/0e9504e37225dc1a53a2f094516b0c48/pruned-fat-tree-k8-labeled.png "Standard Full Fat-Tree k=8")
+![Standard Full Fat-Tree k8.pdf](/uploads/c3b565d7bc1647d3b3e961d2a6c9ccb5/full-fat-tree-k8-labeled.png "Standard Full Fat-Tree k=8")
 
 ## Multiple Rails
 The fattree-multirail branch supports multi-rail fat-tree networks. Multi-rail networks can be deployed to utilize multiple network interface
