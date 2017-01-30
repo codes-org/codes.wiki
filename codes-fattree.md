@@ -83,7 +83,8 @@ full bisection bandwidth. Knowing a full standard fat tree uses k pods of k/2 sw
 pod (k/2 aggregate switches and k/2 edge switches) and each edge switch connects to k/2 terminals,
 then each pod connects to (k/2)*(k/2) terminals. Therefore, the number of pods needed to get
 N-many terminals using the pruned ft_type is Np = ceil(N/[(k/2)*(k/2)]). So the config file
-should have "repetitions" = "switch_count" = Ne = Np*(k/2).
+should have "repetitions" = "switch_count" = Ne = Np*(k/2). In the figure below, darker colored lines
+between Core and Aggregate levels indicate a bundle of two links.
 ![Pruned Fat-Tree k8.png](/uploads/32114b136b65ef29759239144b1a5c26/pruned-fat-tree-k8-labeled.png "Pruned Fat-Tree k=8")
 
 ## Multiple Rails
