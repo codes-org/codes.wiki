@@ -125,6 +125,11 @@ When dump_topo is set, the simulator dumps the topology inside the folder
 specified by routing_folder and exits. Next, follow these steps created by Jens 
 to generate the routing tables stored as LFT files:
 
+Prerequisite: sudo apt install pkg-config tcl-dev graphviz-dev tcl8.6-dev tk8.5-dev gawk)
+There are some dependent packages that should be installed depends on your system. If you cannot pass
+the following step 1, you should check /home/peixin/simulation/ibutils/configure.log to see if you need
+to install some other packages.
+
 (you should replace $P_PATH with your path)
 1. Install fall-in-place toolchain: (patch files can be found in src/util/patches folder of CODES):
 
@@ -138,6 +143,8 @@ wget http://downloads.openfabrics.org/management/opensm-3.3.20.tar.gz
 mv opensm-3.3.20.tar.gz opensm.tar.gz
 wget http://downloads.openfabrics.org/ibutils/ibutils-1.5.7-0.2.gbd7e502.tar.gz
 mv ibutils-1.5.7-0.2.gbd7e502.tar.gz ibutils.tar.gz
+(if using ubuntu, replace previous two commands with: wget https://launchpad.net/ubuntu/+archive/primary/+files/ibutils_1.5.7.orig.tar.gz
+mv ibutils_1.5.7.orig.tar.gz ibutils.tar.gz)
 wget http://downloads.openfabrics.org/management/infiniband-diags-1.6.7.tar.gz
 mv infiniband-diags-1.6.7.tar.gz infiniband-diags.tar.gz
 wget https://www.openfabrics.org/downloads/management/libibmad-1.3.12.tar.gz
@@ -145,6 +152,8 @@ mv libibmad-1.3.12.tar.gz libibmad.tar.gz
 wget https://www.openfabrics.org/downloads/management/libibumad-1.3.10.2.tar.gz
 mv libibumad-1.3.10.2.tar.gz libibumad.tar.gz
 patch -p1 < $P_PATH/fts.patch
+vim simulate.py (search for print and find step 6, then there are 2 ./configure, 
+add —with-tk-lib --with-graphviz-lib just before the '--with-osm' string for both)
 ./simuate.py -s
 ```
 2. Add LFT creating scripts to the fall-in-place toolchain.
