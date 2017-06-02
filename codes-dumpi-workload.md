@@ -4,7 +4,9 @@ Individual operations in the DUMPI traces can be inspected by using the codes-wo
 
 Note that running this utility on a large number of traces will generate a lot of output so it is preferred to run it on a small number of MPI ranks (<4). 
 
+```
  ./bin/codes-workload-dump --type "dumpi-trace-workload" --num-ranks n --dumpi-log  dumpi-trace-dir/dumpi-2014.03.06.20.34.26-
+```
  
 # Replaying Application Traces on Network Models
 
