@@ -1,3 +1,11 @@
+# Inspecting DUMPI Traces
+
+Individual operations in the DUMPI traces can be inspected by using the codes-workload-dump utility (in src/workload). This utility provides detailed information on each of the MPI operations in the logs e.g. operation type (whether send/recv/wait/collective), tag number, number of bytes transmitted (derived from the data type and count of the MPI operation), start and end times of operation.
+
+Note that running this utility on a large number of traces will generate a lot of output so it is preferred to run it on a small number of MPI ranks (<4). 
+
+ ./bin/codes-workload-dump --type "dumpi-trace-workload" --num-ranks n --dumpi-log  dumpi-trace-dir/dumpi-2014.03.06.20.34.26-
+ 
 # Replaying Application Traces on Network Models
 
 Our primary network workload generator is via the DUMPI tool
