@@ -56,7 +56,7 @@ mv dumpi-cortex cortex
 cd cortex
 mkdir build
 cd build
-cmake .. -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=$HOME/CODES/install/cortex -DDUMPI_ROOT=$HOME/CODES/install/dumpi \
+cmake .. -G "Unix Makefiles" -DMPICH_FORWARD:BOOL=TRUE -DCMAKE_INSTALL_PREFIX=$HOME/CODES/install/cortex -DDUMPI_ROOT=$HOME/CODES/install/dumpi \
                                                                 -DBOOST_ROOT=$HOME/CODES/install/boost -DPYTHON_ROOT=$HOME/CODES/install/python
 make
 make install
