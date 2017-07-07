@@ -83,6 +83,12 @@ Use the random node configuration file with the dragonfly network model (random 
 
 Generate your own config files using different job allocations by using instructions at: scripts/allocation_gen/README.txt
 
-## Exercise 5
+## Exercise 5 (For Session III)
 
 Run the above simulations in parallel with --sync=3 (ROSS optimistic mode). 
+
+## Exercise 6 (For Session III)
+
+Generate background network traffic with Multigrid application trace. 
+
+./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --lp-io-dir=dragonfly-multi --lp-io-use-suffix=1 --workload_conf_file=../src/network-workloads/conf/workloads.conf --alloc_file=../src/network-workloads/conf/allocation-synthetic.conf --workload_type=dumpi -- ../src/network-workloads/conf/dragonfly-custom/modelnet-test-dragonfly-theta.conf
