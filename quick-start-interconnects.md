@@ -23,9 +23,12 @@ The AMG and Crystal router traces use point to point operations. Multigrid uses 
 
 ### Running single job with point to point communication
 
+#### Dragonfly Network Model (Theta Configuration)
 >>>
-./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --num_net_traces=216 --lp-io-dir=dragonfly-amg --lp-io-use-suffix=1 --workload_file=../../df_traces/AMG/df_AMG_n216_dumpi/dumpi-2014.03.03.14.55.23- --workload_type=dumpi -- ../src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf
+./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --num_net_traces=216 --lp-io-dir=dragonfly-amg --lp-io-use-suffix=1 --workload_file=df_traces/AMG/df_AMG_n216_dumpi/dumpi-2014.03.03.14.55.23- --workload_type=dumpi -- ../src/network-workloads/conf/dragonfly-custom/modelnet-test-dragonfly-theta.conf
 >>>
+
+Data files with network statistics will be generated in dragonfly-amg-xxx directory (xxx is for the suffix).
 
 ## Exercise 2
 
