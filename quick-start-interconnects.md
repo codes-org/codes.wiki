@@ -23,18 +23,32 @@ The AMG and Crystal router traces use point to point operations. Multigrid uses 
 
 ### Running single job with point to point communication
 
-#### Dragonfly Network Model (Theta Configuration)
+#### Dragonfly Network Model (3K node dragonfly, Theta Configuration)
 >>>
 ./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --num_net_traces=216 --lp-io-dir=dragonfly-amg --lp-io-use-suffix=1 --workload_file=df_traces/AMG/df_AMG_n216_dumpi/dumpi-2014.03.03.14.55.23- --workload_type=dumpi -- ../src/network-workloads/conf/dragonfly-custom/modelnet-test-dragonfly-theta.conf
 >>>
 
 Data files with network statistics will be generated in dragonfly-amg-xxx directory (xxx is for the suffix).
 
+#### Fat Tree Network Model (3.5K node fat tree, based on Summit configuration)
+>>>
+./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --num_net_traces=216 --lp-io-dir=fattree-amg --lp-io-use-suffix=1 --workload_file=../../df_traces/AMG/df_AMG_n216_dumpi/dumpi-2014.03.03.14.55.23- --workload_type=dumpi -- ../src/network-workloads/conf/modelnet-mpi-fattree-summit-k36-n3564.conf
+>>>
+
+Data files with network statistics will be generated in dragonfly-amg-xxx and fattree-amg-xxx directories (xxx is for the suffix).
+
 ## Exercise 2
 
 ### Running single job with collective communication
 
-## Exercise 3
+Build and install Cortex using:
+
+https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-cortex-install
+
+Re-configure and build CODES with Cortex.
+
+Now run the Multigrid trace with 125 ranks. 
+## Exercise 3 
 
 ### Running multiple jobs with contiguous allocation
 
