@@ -23,6 +23,9 @@ The AMG and Crystal router traces use point to point operations. Multigrid uses 
 
 ### Running single job with point to point communication
 
+```
+./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --num_net_traces=216 --lp-io-dir=dragonfly-amg --lp-io-use-suffix=1 --workload_file=../../df_traces/AMG/df_AMG_n216_dumpi/dumpi-2014.03.03.14.55.23- --workload_type=dumpi -- ../src/network-workloads/conf/modelnet-mpi-test-dfly-amg-216.conf
+```
 ## Exercise 2
 
 ### Running single job with collective communication
