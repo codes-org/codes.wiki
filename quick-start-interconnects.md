@@ -16,10 +16,18 @@ wget https://portal.nersc.gov/project/CAL/doe-miniapps-mpi-traces/CrystalRouter/
 
 The AMG and Crystal router traces use point to point operations. Multigrid uses both point to point and collective operations.
 
-## Exercise 1 -- Running single job with point to point communication
+## Exercise 1 
 
-## Exercise 2 -- Running single job with collective communication
+### Running single job with point to point communication
 
-## Exercise 3 -- Running multiple jobs with contiguous allocation
+## Exercise 2
 
-## Exercise 4 -- Running multiple jobs with random job allocation
+### Running single job with collective communication
+
+## Exercise 3
+
+### Running multiple jobs with contiguous allocation
+
+## Exercise 4 
+
+### Running multiple jobs with random job allocation
