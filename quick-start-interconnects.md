@@ -70,6 +70,7 @@ Note: this simulation run will take several minutes.
 >>>
 ./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --lp-io-dir=fattree-multi --lp-io-use-suffix=1 --workload_conf_file=../src/network-workloads/conf/workloads.conf --alloc_file=../src/network-workloads/conf/allocation-cont.conf --workload_type=dumpi -- ../src/network-workloads/conf/modelnet-mpi-fattree-summit-k36-n3564.conf 
 >>>
+
 ## Exercise 4 
 
 ### Running multiple jobs with random job allocation
