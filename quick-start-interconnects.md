@@ -75,7 +75,10 @@ Note: this simulation run will take several minutes.
 
 ### Running multiple jobs with random job allocation
 
-Repeat the simulation run in Exercise 3 by modifying the --alloc_file path to ../src/network-workloads/conf/allocation-rand.conf
+Use the random node configuration file with the dragonfly network model (random node placement on fat tree can generate extensive contention over the network).
 
+>>>
+./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --lp-io-dir=dragonfly-multi --lp-io-use-suffix=1 --workload_conf_file=../src/network-workloads/conf/workloads.conf --alloc_file=../src/network-workloads/conf/allocation-random.conf --workload_type=dumpi -- ../src/network-workloads/conf/dragonfly-custom/modelnet-test-dragonfly-theta.conf 
+>>>
 
 Generate your own config files using different job allocations by using instructions at: scripts/allocation_gen/README.txt
