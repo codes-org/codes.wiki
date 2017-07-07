@@ -82,3 +82,7 @@ Use the random node configuration file with the dragonfly network model (random 
 >>>
 
 Generate your own config files using different job allocations by using instructions at: scripts/allocation_gen/README.txt
+
+## Exercise 5
+
+Run the above simulations in parallel with --sync=3 (ROSS optimistic mode). 
