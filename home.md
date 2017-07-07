@@ -35,4 +35,6 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 * [CODES/ROSS LP Configuration] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
 
+* [Quick Start Interconnect] (https://xgitlab.cels.anl.gov/codes/codes/wikis/quick-start-interconnects)
+
 * [TODO: Add details on tracking memory consumption ]    
