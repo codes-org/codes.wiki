@@ -59,6 +59,21 @@ This should generate an additional file in the fattree-mg directory named as avg
 
 ### Running multiple jobs with contiguous allocation
 
+You will need a workloads file with the number of ranks in each job and path to the DUMPI traces. You will also need an allocation file with the list of ranks to be assigned to each job.
+
+An example workloads file can be found at: codes/src/network-workloads/conf/workloads.conf -- Please modify the paths in the workload file according to the location of the DUMPI traces.
+
+An example allocation file can be found at: codes/src/network-workloads/conf/allocation-conf.conf
+
+Note: this simulation run will take several minutes.
+
+>>>
+./src/network-workloads/model-net-mpi-replay --disable_compute=1 --sync=1 --lp-io-dir=fattree-multi --lp-io-use-suffix=1 --workload_conf_file=../src/network-workloads/conf/workloads.conf --alloc_file=../src/network-workloads/conf/allocation-cont.conf --workload_type=dumpi -- ../src/network-workloads/conf/modelnet-mpi-fattree-summit-k36-n3564.conf 
+>>>
 ## Exercise 4 
 
 ### Running multiple jobs with random job allocation
+
+Repeat the simulation run in Exercise 3 by modifying the --alloc_file path to ../src/network-workloads/conf/allocation-rand.conf
+
+Generate your own config files using different job allocations by using instructions at: scripts/allocation_gen/README.txt
