@@ -10,9 +10,12 @@ https://xgitlab.cels.anl.gov/codes/codes/wikis/installation
 
 wget https://portal.nersc.gov/project/CAL/doe-miniapps-mpi-traces/AMG/df_AMG_n216_dumpi.tar.gz
 
+
 wget https://portal.nersc.gov/project/CAL/doe-miniapps-mpi-traces/MultiGrid_C/MultiGrid_C_n125_dumpi.tar.gz
 
+
 wget https://portal.nersc.gov/project/CAL/doe-miniapps-mpi-traces/CrystalRouter/100.tar.gz
+
 
 The AMG and Crystal router traces use point to point operations. Multigrid uses both point to point and collective operations.
 
