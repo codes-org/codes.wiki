@@ -83,9 +83,7 @@ For building DUMPI with mpich3 versions and higher, use the following build
   +git
   +cmake
 ```
-5- To install CODES with Cortex, see instructions at 
-
-https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-cortex-install
+5- To install CODES with Cortex, see instructions at https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-cortex-install
 
 ## Notes on using the clang static analyzer
 
