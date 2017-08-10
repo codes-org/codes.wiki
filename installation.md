@@ -83,6 +83,7 @@ For building DUMPI with mpich3 versions and higher, use the following build
   +git
   +cmake
 ```
+5- To install CODES with Cortex, see instructions at CODES-Cortex-Install
 
 ## Notes on using the clang static analyzer
 
