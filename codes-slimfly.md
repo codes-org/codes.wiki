@@ -14,7 +14,7 @@ resulting in a bipartite graph between subgraphs. Each router has "h" global con
 which connect to routers in the opposing subgraph and are governed by equation (3). 
 Each router has “p” number of compute nodes connected to it. The theoretical upper 
 bound for bisection bandwidth for the Slim Fly 
-topology is achieved when p = floor(k/2).
+topology is achieved when p = floor(k'/2).
 
 ```
 router(0, x, y) is connected to (0, x, y') iff y-y' in X  (1)
