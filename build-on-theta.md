@@ -15,7 +15,7 @@ make && make install
 
 * Configure ROSS like this:
 
-`ARCH=x86_64 CC=cc CXX=CC cmake -DCMAKE_INSTALL_PREFIX=/home/carns/working/install-theta ../`
+`ARCH=x86_64 CC=cc CXX=CC cmake -DCMAKE_INSTALL_PREFIX=../install ../`
 
 make && make install
 
