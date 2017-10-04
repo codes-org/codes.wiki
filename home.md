@@ -37,4 +37,6 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 * [Quick Start Interconnect] (https://xgitlab.cels.anl.gov/codes/codes/wikis/quick-start-interconnects)
 
+* [Building on Theta] (https://xgitlab.cels.anl.gov/codes/codes/wikis/build-on-theta)
+
 * [TODO: Add details on tracking memory consumption ]    
