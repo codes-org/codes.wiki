@@ -27,4 +27,5 @@ CC=cc CXX=CC PKG_CONFIG_PATH=dev/ROSS/lib/pkgconfig:/soft/perftools/darshan/dars
 ```
 
 make && make install
+
 make tests
