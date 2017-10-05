@@ -29,3 +29,5 @@ CC=cc CXX=CC PKG_CONFIG_PATH=dev/ROSS/lib/pkgconfig:/soft/perftools/darshan/dars
 make && make install
 
 make tests
+
+* Set current working directory to codes/build for running the dragonfly-custom simulations. The model depends on network configuration files that have a relative path. 
