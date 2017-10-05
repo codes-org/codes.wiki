@@ -2,7 +2,7 @@
 
 * Build DUMPI as follows
 
-`./configure --enable-libdumpi --enable-shared --enable-libundumpi --prefix=dumpi/install CC=cc CXX=CC CFLAGS=-g -O0 -DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1` LDFLAGS=-dynamic
+`./configure --enable-libdumpi --enable-shared --enable-libundumpi --prefix=dumpi/install CC=cc CXX=CC CFLAGS=-g -O0 -DMPICH_SUPPRESS_PROTOTYPES=1 -DHAVE_PRAGMA_HP_SEC_DEF=1 LDFLAGS=-dynamic`
 
 make && make install
 
