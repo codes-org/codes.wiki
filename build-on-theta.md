@@ -31,3 +31,5 @@ make && make install
 make tests
 
 * Set current working directory to codes/build for running the dragonfly-custom simulations. The model depends on network configuration files that have a relative path. 
+
+* Running on theta: Set options -n for number of pes per node, -N for total number of processes (pes * number of nodes) and -j for number of threads per core.
