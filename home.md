@@ -39,4 +39,6 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 * [Building on Theta] (https://xgitlab.cels.anl.gov/codes/codes/wikis/build-on-theta)
 
+* [Known Issues] (https://xgitlab.cels.anl.gov/codes/codes/wikis/known-issues)
+
 * [TODO: Add details on tracking memory consumption ]    
