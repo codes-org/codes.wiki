@@ -24,9 +24,33 @@
   codes/scripts/gen-cray-topo/README.txt
 
 - Custom Configuration: The model can be configured with an arbitrary number of
-  groups and number of routers within a group. For instructions on how to
-  generate a custom network configuration, see
-  codes/scripts/gen-cray-topo/README.txt
+  groups and number of routers within a group. A configuration build tool can be found at:
+  scripts/gen-cray-topo/connections_general_patched.
+
+    Building the custom configuration tool:
+```
+    mpicc connections_general_patched -o connections_general_patched
+```
+    Running the custom configuration tool:
+```
+    ./connections_general_patched g r c can cir cic intra-file inter-file 
+```
+    Arguments:
+    * **g**: number of groups in the network
+    * **r**: number of router rows within a group
+    * **c**: number of router columns within a group
+    * **can**: connections across groups (number of redundant channels between groups)
+    * **cir**: connections in row (number of channels between two routers in same row)
+    * **cic**: connections in column ( number of channels between two routers in same column)
+    * **intra-file**: output files for intra-group connections
+    * **inter-file**: output file for inter-group connections
+
+- The scripts and code for translating existing topologies and generating
+  cray-style dragonfly topologies have been contributed by Nikhil Jain, Abhinav
+  Bhatele and Peer-Timo Breemer from LLNL.
+
+- For details on cray XC dragonfly network topology, see the following paper:
+  * Greg Faanes, Abdulla Bataineh, Duncan Roweth, Tom Court, Edwin Froese, Bob Alverson, Tim Johnson, Joe Kopnick, Mike Higgins, and James Reinhard. 2012. [Cray cascade: a scalable HPC system based on a Dragonfly network](https://dl.acm.org/citation.cfm?id=2389136). In Proceedings of the International Conference on High Performance Computing, Networking, Storage and Analysis (SC '12). IEEE Computer Society Press, Los Alamitos, CA, USA, , Article 103 , 9 pages.
 
 ## Routing Protocols
 - Minimal: Within a group, a minimal route will traverse three intermediate
