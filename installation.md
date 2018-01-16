@@ -46,7 +46,7 @@ cd build
 ```
 
 To enable network tracing with dumpi
-    (http://sst.sandia.gov/about_dumpi.html), use the option
+    (https://github.com/sstsimulator/sst-dumpi), use the option
    ` --with-dumpi=/path/to/dumpi/install `with configure.
 
 NOTE: we only require libundumpi for trace processing. Hence, if building
