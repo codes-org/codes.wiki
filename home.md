@@ -28,6 +28,7 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
   * [Slim fly network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-slimfly)
   * [LogGP network model] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
    * [Simple-net/SimpleP2P network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-simplenet)
+  * [Dragonfly Plus Network Model](dragonfly-plus)
 
 * [Storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
 
