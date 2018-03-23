@@ -1,10 +1,10 @@
-1- Checkout the SWM workloads and build them as follows. Note that on some machines, this would need a newer gcc version 7.1 or above. With older gcc versions, you might get the error 'nullptr not recognized'.
+1- Checkout the SWM workloads and build them as follows. Note that on some machines, this would need swapping a newer gcc version 7.1 or above. With older gcc versions, you might get the error 'nullptr not recognized'.
 
 `../configure --prefix=/home/mubarak/codes-online/workloads/swm/install`
 
-make 
+`make` 
 
-make install
+`make install`
 
 2- Checkout argobots and build as follows:
 
