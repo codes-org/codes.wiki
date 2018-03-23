@@ -6,6 +6,8 @@
 
 `make install`
 
+Note that you will need boost for building SWM workloads.
+
 2- Checkout argobots and build as follows:
 
 `git clone https://github.com/pmodels/argobots.git`
