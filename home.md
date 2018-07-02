@@ -13,6 +13,8 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 * [Best practices for developing CODES models] (https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
 
+* [Optimistic Performance Tuning Tips](https://xgitlab.cels.anl.gov/codes/codes/wikis/Optimistic-Performance-Tuning-Tips)
+
 * [Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
   * [I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads)
   *  [Synthetic network workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-synthetic-replay)
