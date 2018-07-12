@@ -44,4 +44,6 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 * [Known Issues] (https://xgitlab.cels.anl.gov/codes/codes/wikis/known-issues)
 
+* [Using ROSS Instrumentation with CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/Using-ROSS-Instrumentation-with-CODES)
+
 * [TODO: Add details on tracking memory consumption ]    
