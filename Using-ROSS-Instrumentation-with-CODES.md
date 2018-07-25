@@ -157,6 +157,3 @@ This is due to a Damaris call in `tw_init()` that splits the MPI communicator.
 `MPI_COMM_CODES` starts off as `MPI_COMM_WORLD`. 
 After the call to `tw_init()`, you need to make a call to `codes_comm_update()` (defined in `src/util/codes-comm.c`), which will set `MPI_COMM_CODES` to `MPI_COMM_ROSS` and will not contain any Damaris ranks.
 
-
-This component is not yet merged into CODES master.
-You can use the `damaris` branch of CODES to use this functionality.
