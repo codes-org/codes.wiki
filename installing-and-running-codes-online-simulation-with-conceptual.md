@@ -105,14 +105,16 @@ python $HOME/CODES/codes/scripts/translate_conc_src.py $HOME/CODES/conceptual_be
 * Running the simulation in sequential mode 
 
 ```bash
-$HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1 --num_net_traces=2 --workload_name=conceptual-latency  --workload_type=online 
+$HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1 --num_net_traces=2 
+        --workload_name=conceptual-latency  --workload_type=online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
 * Running the simulation in optimistic mode 
 
 ```bash
-mpirun -np 2 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=3 --num_net_traces=2 --workload_name=conceptual-latency  --workload_type=online 
+mpirun -np 2 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=3 --num_net_traces=2 
+        --workload_name=conceptual-latency  --workload_type=online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
