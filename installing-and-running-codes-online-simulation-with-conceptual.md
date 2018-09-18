@@ -106,7 +106,7 @@ python $HOME/CODES/codes/scripts/translate_conc_src.py $HOME/CODES/conceptual_be
 
 ```bash
 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1 --num_net_traces=2 
-        --workload_name=conceptual-latency  --workload_type=online 
+	--workload_name=conceptual-latency  --workload_type=online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
@@ -114,7 +114,7 @@ $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1 --num_net_traces=2
 
 ```bash
 mpirun -np 2 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=3 --num_net_traces=2 
-        --workload_name=conceptual-latency  --workload_type=online 
+	--workload_name=conceptual-latency  --workload_type=online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
