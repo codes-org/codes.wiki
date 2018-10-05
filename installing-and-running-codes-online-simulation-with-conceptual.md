@@ -86,17 +86,11 @@ cd ../..
 
 Create a directory in which all the online workload files will be stored. In the following, we will assume this directory is $HOME/CODES/conceptual_benchmarks.
 
-* translate the conceptual language files to MPI programs. For example,
+* We created a python script to translate the conceptual language files under directory $HOME/CODES/conceptual_benchmarks into skeleton MPI programs. For example,
+
 
 ```bash
-cd $HOME/CODES/conceptual_benchmarks
-$HOME/CODES/install/conceptual/bin/ncptl --backend=c_mpi --no-compile $HOME/CODES/conceptual/examples/latency.ncptl --output latency.c
-```
-
-* turn the MPI programs under $HOME/CODES/conceptual_benchmarks into skeleton MPI programs.
-
-```bash
-python $HOME/CODES/codes/scripts/translate_conc_src.py $HOME/CODES/conceptual_benchmarks $HOME/CODES/codes
+python $HOME/CODES/codes/scripts/translate_conc_src.py $HOME/CODES/conceptual_benchmarks $HOME/CODES/codes $HOME/CODES/install/conceptual/bin/ncptl
 ```
 
 
