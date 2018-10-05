@@ -84,15 +84,24 @@ cd ../..
 
 ### Prepare the online workload
 
-Create a directory in which all the online workload files will be stored. In the following, we will assume this directory is $HOME/CODES/conceptual_benchmarks.
+Create a directory in which all the online workload files will be stored. In the following, we will assume this directory is $HOME/CODES/codes/scripts/conceptual_benchmarks.
 
-* We created a python script to translate the conceptual language files under directory $HOME/CODES/conceptual_benchmarks into skeleton MPI programs. For example,
+* We created a python script to translate the conceptual language files under directory $HOME/CODES/codes/scripts/conceptual_benchmarks into skeleton MPI programs. For example,
 
 
 ```bash
-python $HOME/CODES/codes/scripts/translate_conc_src.py $HOME/CODES/conceptual_benchmarks $HOME/CODES/codes $HOME/CODES/install/conceptual/bin/ncptl
+cd $HOME/CODES/codes/scripts/conceptual_benchmarks
+python ./translate_conc_src.py ./ $HOME/CODES/codes $HOME/CODES/install/conceptual/bin/ncptl
 ```
 
+### Recompile CODES
+
+```bash
+cd $HOME/CODES/codes/build
+make
+make install
+cd ../..
+```
 
 ### Running simulations
 
