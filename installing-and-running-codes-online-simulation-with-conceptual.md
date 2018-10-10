@@ -103,6 +103,25 @@ make install
 cd ../..
 ```
 
+### Create Conceptual Configuration File
+In $HOME/CODES/configrootdir, a JSON file named conceptual.json should be created to specify the parameters of the Conceptual benchmarks.
+
+```bash
+cat $HOME/CODES/configrootdir/conceptual.json
+{
+  "latency": {
+    "argc": 5,
+    "argv": [
+      "latency",
+      "-r",
+      "10000",
+      "-m",
+      "1K"
+    ]
+  }
+}
+```
+
 ### Running simulations
 
 * Running the simulation in sequential mode 
