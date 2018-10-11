@@ -128,7 +128,7 @@ cat $HOME/CODES/configrootdir/conceptual.json
 
 ```bash
 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1 --num_net_traces=2 
-	--workload_name=conceptual-latency  --workload_type=online 
+	--workload_name=conceptual-latency  --workload_type=conc-online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
@@ -136,7 +136,7 @@ $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1 --num_net_traces=2
 
 ```bash
 mpirun -np 2 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=3 --num_net_traces=2 
-	--workload_name=conceptual-latency  --workload_type=online 
+	--workload_name=conceptual-latency  --workload_type=conc-online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
@@ -146,7 +146,7 @@ mpirun -np 2 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=3 --num_n
 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1
 	--workload_conf_file=$HOME/CODES/codes/src/network-workloads/conf/online-workloads.conf
 	--alloc_file=$HOME/CODES/codes/src/network-workloads/conf/online-allocation-rand.conf
-	--workload_type=online 
+	--workload_type=conc-online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
 
@@ -156,6 +156,6 @@ $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=1
 mpirun -np 4 $HOME/CODES/install/codes/bin/model-net-mpi-replay --sync=3
 	--workload_conf_file=$HOME/CODES/codes/src/network-workloads/conf/online-workloads.conf
 	--alloc_file=$HOME/CODES/codes/src/network-workloads/conf/online-allocation-rand.conf
-	--workload_type=online 
+	--workload_type=conc-online 
 	-- $HOME/CODES/codes/src/network-workloads/conf/modelnet-mpi-test.conf
 ```
