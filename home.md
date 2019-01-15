@@ -46,4 +46,6 @@ The CODES project is a collaboration between the Mathematics and Computer Scienc
 
 * [Using ROSS Instrumentation with CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/Using-ROSS-Instrumentation-with-CODES)
 
+* [Quality of Service quick-start](https://xgitlab.cels.anl.gov/codes/codes/wikis/Quality-of-Service)
+
 * [TODO: Add details on tracking memory consumption ]    
