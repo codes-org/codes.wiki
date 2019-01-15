@@ -87,7 +87,7 @@ PARAMS
    cn_bandwidth="25.0";
 # ROSS message size
    message_size="656";
-# number of compute nodes connected to router, dictated by dragonfly config file
+# number of compute nodes connected to router
    num_cns_per_router="8";
 # number of global channels per router
    num_global_channels="8";
@@ -98,7 +98,7 @@ PARAMS
 # routing protocol to be used
    routing="prog-adaptive"; 
 # minimal route threshold before considering non-minimal paths
-   adaptive_threshold="131072"; #1/16 of 32768
+   adaptive_threshold="131072";
 
 # -vvv- QoS Specific Parameters -vvv-
 
