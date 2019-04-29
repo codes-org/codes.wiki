@@ -159,7 +159,7 @@ q. vim simulate.py (search for print and find step 6, then there are 2 ./configu
 add —with-tk-lib --with-graphviz-lib just before the '--with-osm' string for both)  
 r. ./simuate.py -s  
     ```
-2. Add LFT creating scripts to the fall-in-place toolchain.
+2. Add LFT creating scripts to the fall-in-place toolchain.  
     ```
 a. cd $HOME/simulation/scripts  
 b. patch -p1 < $P_PATH/lft.patch  
