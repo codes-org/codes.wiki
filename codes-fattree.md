@@ -145,19 +145,19 @@ f. wget http://downloads.openfabrics.org/management/opensm-3.3.20.tar.gz
 g. mv opensm-3.3.20.tar.gz opensm.tar.gz  
 h. wget http://downloads.openfabrics.org/ibutils/ibutils-1.5.7-0.2.gbd7e502.tar.gz  
 i. mv ibutils-1.5.7-0.2.gbd7e502.tar.gz ibutils.tar.gz  
-(if using ubuntu, replace previous two commands with: wget 
-https://launchpad.net/ubuntu/+archive/primary/+files/ibutils_1.5.7.orig.tar.gz)  
-j. mv ibutils_1.5.7.orig.tar.gz ibutils.tar.gz)  
-k. wget http://downloads.openfabrics.org/management/infiniband-diags-1.6.7.tar.gz  
-l. mv infiniband-diags-1.6.7.tar.gz infiniband-diags.tar.gz   
-m. wget https://www.openfabrics.org/downloads/management/libibmad-1.3.12.tar.gz  
-n. mv libibmad-1.3.12.tar.gz libibmad.tar.gz  
-o. wget https://www.openfabrics.org/downloads/management/libibumad-1.3.10.2.tar.gz  
-p. mv libibumad-1.3.10.2.tar.gz libibumad.tar.gz  
-q. patch -p1 < $P_PATH/fts.patch  
-r. vim simulate.py (search for print and find step 6, then there are 2 ./configure, 
+(if using ubuntu, replace previous two commands with: 
+wget https://launchpad.net/ubuntu/+archive/primary/+files/ibutils_1.5.7.orig.tar.gz  
+mv ibutils_1.5.7.orig.tar.gz ibutils.tar.gz)  
+j. wget http://downloads.openfabrics.org/management/infiniband-diags-1.6.7.tar.gz  
+k. mv infiniband-diags-1.6.7.tar.gz infiniband-diags.tar.gz   
+l. wget https://www.openfabrics.org/downloads/management/libibmad-1.3.12.tar.gz  
+m. mv libibmad-1.3.12.tar.gz libibmad.tar.gz  
+n. wget https://www.openfabrics.org/downloads/management/libibumad-1.3.10.2.tar.gz  
+o. mv libibumad-1.3.10.2.tar.gz libibumad.tar.gz  
+p. patch -p1 < $P_PATH/fts.patch  
+q. vim simulate.py (search for print and find step 6, then there are 2 ./configure, 
 add —with-tk-lib --with-graphviz-lib just before the '--with-osm' string for both)  
-i. ./simuate.py -s  
+r. ./simuate.py -s  
     ```
 2. Add LFT creating scripts to the fall-in-place toolchain.
     ```
