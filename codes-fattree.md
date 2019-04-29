@@ -159,7 +159,9 @@ q. vim simulate.py (search for print and find step 6, then there are 2 ./configu
 add —with-tk-lib --with-graphviz-lib just before the '--with-osm' string for both)  
 r. ./simuate.py -s  
     ```
-2. Add LFT creating scripts to the fall-in-place toolchain.  
+
+2. Add LFT creating scripts to the fall-in-place toolchain.
+
     ```
 a. cd $HOME/simulation/scripts  
 b. patch -p1 < $P_PATH/lft.patch  
@@ -174,5 +176,6 @@ d. chmod +x create_static_lft.sh
 a. export OSM_ROUTING="ftree"  
 b. ~/simulation/scripts/create_static_lft.sh routing_folder dot_file  
     ```
+
 (in above, routing_folder and dot_file should be same as the one used during the run used to dump the topology).
 Now, the routing table stored as LFT files should be in the routing_folder.
