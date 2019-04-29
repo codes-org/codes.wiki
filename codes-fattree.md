@@ -136,43 +136,43 @@ to install some other packages.
 1. Install fall-in-place toolchain: (patch files can be found in src/util/patches folder of CODES):
 
     ```
-a. wget http://htor.inf.ethz.ch/sec/fts.tgz
-b. tar xzf fts.tgz
-c. cd fault_tolerance_simulation/
-d. rm 0001-*.patch 0002-*.patch 0003-*.patch 0004-*.patch 0005-*.patch
-e. tar xzf $P_PATH/sar.patches.tgz
-f. wget http://downloads.openfabrics.org/management/opensm-3.3.20.tar.gz
-g. mv opensm-3.3.20.tar.gz opensm.tar.gz
-h. wget http://downloads.openfabrics.org/ibutils/ibutils-1.5.7-0.2.gbd7e502.tar.gz
-i. mv ibutils-1.5.7-0.2.gbd7e502.tar.gz ibutils.tar.gz
+a. wget http://htor.inf.ethz.ch/sec/fts.tgz  
+b. tar xzf fts.tgz   
+c. cd fault_tolerance_simulation/  
+d. rm 0001-*.patch 0002-*.patch 0003-*.patch 0004-*.patch 0005-*.patch  
+e. tar xzf $P_PATH/sar.patches.tgz  
+f. wget http://downloads.openfabrics.org/management/opensm-3.3.20.tar.gz  
+g. mv opensm-3.3.20.tar.gz opensm.tar.gz  
+h. wget http://downloads.openfabrics.org/ibutils/ibutils-1.5.7-0.2.gbd7e502.tar.gz  
+i. mv ibutils-1.5.7-0.2.gbd7e502.tar.gz ibutils.tar.gz  
 (if using ubuntu, replace previous two commands with: wget 
-https://launchpad.net/ubuntu/+archive/primary/+files/ibutils_1.5.7.orig.tar.gz
-j. mv ibutils_1.5.7.orig.tar.gz ibutils.tar.gz)
-k. wget http://downloads.openfabrics.org/management/infiniband-diags-1.6.7.tar.gz
-l. mv infiniband-diags-1.6.7.tar.gz infiniband-diags.tar.gz
-m. wget https://www.openfabrics.org/downloads/management/libibmad-1.3.12.tar.gz
-n. mv libibmad-1.3.12.tar.gz libibmad.tar.gz
-o. wget https://www.openfabrics.org/downloads/management/libibumad-1.3.10.2.tar.gz
-p. mv libibumad-1.3.10.2.tar.gz libibumad.tar.gz
-q. patch -p1 < $P_PATH/fts.patch
+https://launchpad.net/ubuntu/+archive/primary/+files/ibutils_1.5.7.orig.tar.gz)  
+j. mv ibutils_1.5.7.orig.tar.gz ibutils.tar.gz)  
+k. wget http://downloads.openfabrics.org/management/infiniband-diags-1.6.7.tar.gz  
+l. mv infiniband-diags-1.6.7.tar.gz infiniband-diags.tar.gz   
+m. wget https://www.openfabrics.org/downloads/management/libibmad-1.3.12.tar.gz  
+n. mv libibmad-1.3.12.tar.gz libibmad.tar.gz  
+o. wget https://www.openfabrics.org/downloads/management/libibumad-1.3.10.2.tar.gz  
+p. mv libibumad-1.3.10.2.tar.gz libibumad.tar.gz  
+q. patch -p1 < $P_PATH/fts.patch  
 r. vim simulate.py (search for print and find step 6, then there are 2 ./configure, 
-add —with-tk-lib --with-graphviz-lib just before the '--with-osm' string for both)
-i. ./simuate.py -s
+add —with-tk-lib --with-graphviz-lib just before the '--with-osm' string for both)  
+i. ./simuate.py -s  
     ```
 2. Add LFT creating scripts to the fall-in-place toolchain.
     ```
-a. cd $HOME/simulation/scripts
-b. patch -p1 < $P_PATH/lft.patch
-c. chmod +x post_process_*
-d. chmod +x create_static_lft.sh 
+a. cd $HOME/simulation/scripts  
+b. patch -p1 < $P_PATH/lft.patch  
+c. chmod +x post_process_*  
+d. chmod +x create_static_lft.sh   
     ```
 
 3.  Choose a routing algorithm which should be used by OpenSM
  (possible options: updn, dnup, ftree, lash, dor, torus-2QoS, dfsssp, sssp)
 
     ```
-a. export OSM_ROUTING="ftree"
-b. ~/simulation/scripts/create_static_lft.sh routing_folder dot_file
+a. export OSM_ROUTING="ftree"  
+b. ~/simulation/scripts/create_static_lft.sh routing_folder dot_file  
     ```
 (in above, routing_folder and dot_file should be same as the one used during the run used to dump the topology).
 Now, the routing table stored as LFT files should be in the routing_folder.
