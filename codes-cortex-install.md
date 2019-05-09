@@ -48,7 +48,7 @@ cd boost
 ./b2 install
 ```
 
-###  Installing Corex (mandatory)
+###  Installing Cortex (mandatory)
 
 ```bash
 git clone https://xgitlab.cels.anl.gov/mdorier/dumpi-cortex.git
@@ -83,7 +83,6 @@ cd ../..
 ```bash
 git clone https://xgitlab.cels.anl.gov/codes/codes.git
 cd codes
-git checkout cortex
 ./prepare.sh
 mkdir build
 cd build
