@@ -37,7 +37,7 @@ cd ../..
 
 Make sure you PATH points to where the previously built Python is installed, before continuing. Conflict between different Python installations are the source of most issues in later steps of the installation process.
 
-Download boost at http://www.boost.org/users/download/ (version 1.62 is required. Higher versions might lead to build issues.)
+Download boost at http://www.boost.org/users/download/ (version 1.62 is required. Other versions might lead to build issues. 1.62 is available at the boost archives.)
 
 ```bash
 tar xvf boost_1_62_0.tar.gz
