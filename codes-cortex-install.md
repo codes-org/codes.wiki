@@ -67,7 +67,7 @@ NOTE: if you don't want Python, remove the definitions of BOOST_ROOT and PYTHON_
 ### Installing ROSS
 
 ```bash
-git clone https://github.com/carothersc/ROSS.git
+git clone https://github.com/ROSS-org/ROSS.git
 mv ROSS ross
 cd ross
 mkdir build
