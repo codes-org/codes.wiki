@@ -7,46 +7,46 @@ Our simulations build upon the Rensselaer Optimistic Simulation System (ROSS), a
 The CODES project is a collaboration between the Mathematics and Computer Science department at Argonne National Laboratory and Rensselaer Polytechnic Institute. We collaborate with researchers at University of California at Davis to come up with novel methods for analysis and visualizations of large-scale event driven simulations. We also collaborate with Lawrence Livermore National Laboratory for modeling HPC interconnect systems.
 
 ## Links
-* [Installation Guide](https://xgitlab.cels.anl.gov/codes/codes/wikis/installation)
+* [Installation Guide](installation)
 
-* [CODES/ROSS resources](https://xgitlab.cels.anl.gov/codes/codes/wikis/getting-started)
+* [CODES/ROSS resources](getting-started)
 
-* [Best practices for developing CODES models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-best-practices)
+* [Best practices for developing CODES models](codes-best-practices)
 
-* [Optimistic Performance Tuning Tips](https://xgitlab.cels.anl.gov/codes/codes/wikis/Optimistic-Performance-Tuning-Tips)
+* [Optimistic Performance Tuning Tips](Optimistic-Performance-Tuning-Tips)
 
-* [Workload generator](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-workloads)
-  * [I/O workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-io-workloads)
-  *  [Synthetic network workloads](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-synthetic-replay)
-  * [DUMPI application traces](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dumpi-workload)
-  * [CoNCePTuaL Domain Specific Language](https://xgitlab.cels.anl.gov/codes/codes/wikis/installing-and-running-codes-online-simulation-with-conceptual)
+* [Workload generator](codes-workloads)
+  * [I/O workloads](codes-io-workloads)
+  *  [Synthetic network workloads](codes-synthetic-replay)
+  * [DUMPI application traces](codes-dumpi-workload)
+  * [CoNCePTuaL Domain Specific Language](installing-and-running-codes-online-simulation-with-conceptual)
 
 * [Translating collectives via Cortex](codes-cortex-workload)
 
-* [CODES network modeling](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-networks)
-   * [Multi-rail fat tree network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-fattree)
-   * [Dragonfly network model(Dally style)](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly-old)
-   * [Dragonfly network model(Cray style)](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-dragonfly)
-   * [Torus network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-torus)
-  * [Slim fly network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-slimfly)
-  * [LogGP network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-loggp)
-   * [Simple-net/SimpleP2P network model](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-simplenet)
+* [CODES network modeling](codes-networks)
+   * [Multi-rail fat tree network model](codes-fattree)
+   * [Dragonfly network model(Dally style)](codes-dragonfly-old)
+   * [Dragonfly network model(Cray style)](codes-dragonfly)
+   * [Torus network model](codes-torus)
+  * [Slim fly network model](codes-slimfly)
+  * [LogGP network model](codes-loggp)
+   * [Simple-net/SimpleP2P network model](codes-simplenet)
   * [Dragonfly Plus Network Model](dragonfly-plus)
 
-* [Storage/utility models](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-storage-models)
+* [Storage/utility models](codes-storage-models)
 
-* [Generating job allocations](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-allocations)
+* [Generating job allocations](codes-allocations)
 
-* [CODES/ROSS LP Configuration](https://xgitlab.cels.anl.gov/codes/codes/wikis/codes-configuration)
+* [CODES/ROSS LP Configuration](codes-configuration)
 
-* [Quick Start Interconnect](https://xgitlab.cels.anl.gov/codes/codes/wikis/quick-start-interconnects)
+* [Quick Start Interconnect](quick-start-interconnects)
 
-* [Building on Theta](https://xgitlab.cels.anl.gov/codes/codes/wikis/build-on-theta)
+* [Building on Theta](build-on-theta)
 
-* [Known Issues](https://xgitlab.cels.anl.gov/codes/codes/wikis/known-issues)
+* [Known Issues](known-issues)
 
-* [Using ROSS Instrumentation with CODES](https://xgitlab.cels.anl.gov/codes/codes/wikis/Using-ROSS-Instrumentation-with-CODES)
+* [Using ROSS Instrumentation with CODES](Using-ROSS-Instrumentation-with-CODES)
 
-* [Quality of Service quick-start](https://xgitlab.cels.anl.gov/codes/codes/wikis/Quality-of-Service)
+* [Quality of Service quick-start](Quality-of-Service)
 
 * [TODO: Add details on tracking memory consumption ]    
