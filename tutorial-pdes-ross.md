@@ -1,4 +1,4 @@
-# Starting from Scratch
+# Tutorial: PDES and ROSS - Starting from Scratch
 
 This page assumes that you are entirely unfamiliar with CODES and PDES. You're here because you want to utilize the CODES network interconnect simulator for _some_ purpose, but not everyone that is sitting where you're currently sitting will want to use CODES for the same purpose. That makes writing introductions to the simulator somewhat difficult as information that is critical for some may be useless for others. So assuming that you know _nothing_ and are here to learn at least a little about _everything_ is actually easier than trying to make a page for every experience level.
 
@@ -72,48 +72,5 @@ This might have already occurred to you, but what happens when we have randomnes
 
 With this, if reverse computation handlers are written by the developer correctly, the simulation should ALWAYS have the exact same output regardless of if it was run with 1, 4, 16, or 65,536 PEs.
 
-# CODES
-
-A CODES simulation consists of three main parts: a workload, a network model, and the CODES core which acts as a sort of glue, interfacing the two other parts.
-
-## Workload
-The workload consists of many processes/ranks. These ranks can be considered tasks on compute nodes. Each rank in the workload creates traffic "events" in the simulation, specifying a time when that event is to happen and to what other rank that event is to be sent to. Each rank in the workload is represented by an LP (usually named `nw-lp`).
-
-There are three main types of workloads supported by vanilla CODES:
-
-1. Synthetic
-2. Traces
-3. Online
-
-### Synthetic Workloads
-Synthetic workloads are very simple. Each rank will generate a number of messages to send to other ranks. Once all ranks have sent and received all of their messages, the simulation ends. One can write a synthetic workload "program" that can create essentially any arbitrary pattern of communicaiton. There is one catch to writing your own synthetic workload: it requires a little bit of familiarity with discrete event simulation _and_ if you intend to make use of optimistic execution offered by ROSS/CODES, then you will need to write not only the forward event handlers but also the reverse event handlers.
-
-### Trace Workloads
-Core CODES supports DUMPI traces to supply traffic to the network model. These are essentially files that contain the communication patterns utilized by real-world HPC applications. We aren't simulating the actual execution of these applications but we are seeing how their communication plays out on the network model.
-
-### Online Workloads
-A new feature of CODES is the utilization of online workloads. These are a special type of synthetic workloads that may actually do some work that makes the resulting communication patterns more realistic than what is possible from a plain synthetic workload. Currently supported by core CODES is Intel's Scalable Workload Models (SWMs). CoNCePTuaL DSL based online workloads are currently in the process of being brought into mainline core operation.
-
-## Network Model
-While we have LPs that represent tasks that create traffic, we still need something for this traffic to be put _onto_. The network model in CODES is what we refer to the **Terminals** (sometimes referred to as **Compute Nodes**) and **Routers** (sometimes referred to as **Switches**) that make up the interconnect system. While the terminals technically aren't a part of the interconnect, it has proven beneficial to keep it distinct from the `nw-lp` workload LPs as it gives us greater flexibility. It lets us, if we wanted to, have multiple tasks per terminal or have terminal behavior or data collection that is unique to a particular interconnect model.
-
-## Toy CODES Model
-Let's apply what we've learned so far and map out, on paper, a simple CODES simulation.
-
-Let's say we're going to simulate an All-to-All switch network with 4 switches and 1 terminal attached to each switch. Each terminal has a single simulated workload task on it and it's just going to run a simple synthetic workload where each workload LP send 10 messages to random other workload LPs before the simulation is concluded.
-
-We would have 4 `nw-lp` LPs that create traffic to send to other workload LPs over the above defined network. We'd have to have forward and reverse handlers for this LP type. The forward would create an event and send it to a random destination workload LP and then increment its message counter. If the message counter is `>= 10` then it stops. We'd need a reverse handler that decrements that message counter so that the workload LP would send a net of 10 messages. 
-
-We would have 4 terminal LPs that generate packets on the network at the order of its respective workload LP. We'd need forward event handlers (and reverse handlers!) for what happens when a generation event is ordered as well as what happens when a packet is receieved from a router on the network.
-
----WORK IN PROGRESS ---
-
-
-## Dependencies
-1. Latest version of ROSS (CODES latest master branch is designed to always work with latest ROSS master branch. CODES Releases will have a recommended ROSS release paired with them)
-2. MPI (Currently preferring OpenMPI 4.0)
-3. Autoconf --version >=2.67
-4. Automake --version >= 1.16
-5. Bison (3.4 tested)
-6. Flex  (2.5.35 tested)
-7. pkg-config (0.29.2 tested)
+# Next Up:
+## [Tutorial: CODES overview](tutorial-codes-overview)
