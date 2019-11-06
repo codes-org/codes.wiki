@@ -11,6 +11,7 @@ Historically, the CODES project has been a collaboration between the Mathematics
 * [PDES and ROSS: Starting from Scratch](tutorial-pdes-ross)
 * [CODES Overivew](tutorial-codes-overview)
 * [Installing CODES](tutorial-installation)
+* [Synthetic Workload Development](tutorials/tutorial-codes-synthetic-workload-development.md)
 
 
 ## Links
