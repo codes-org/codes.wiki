@@ -37,7 +37,19 @@ Again, we recommend that you have some parent directory structure as mentioned i
 
 A standard installation of CODES, assuming that you have all of the dependencies installed, is pretty simple. We need the CODES repository, a build folder to install it and the location of the ROSS pkg-config directory which has information about the ROSS library necessary for running CODES. If you followed the above installation of ROSS then this directory is located at `~/codes-dev/build-ross/lib/pkgconfig`. The build system that CODES uses requires absolute paths so `~` will have to be expanded to the absolute path to your home directory in this example.
 
-Here's a quick and dirty out-of-tree installation of CODES:
+Some guides for codes may expect an in-tree installation of CODES so if you're a complete beginner, that's generally recommended:
+```
+    cd ~/codes-dev
+    git clone http://github.com/codes-org/codes.git
+    cd codes
+    ./prepare.sh
+    mkdir build
+    cd build
+    ../configure --prefix=<PATH-TO-HOME>/codes-dev/codes/build PKG_CONFIG_PATH=<PATH-TO-HOME>/codes-dev/build-ross/lib/pkgconfig CC=mpicc CXX=mpicxx CFLAGS=-g CXXFLAGS=-g
+
+```
+
+If you know what you're doing, here's a quick and dirty out-of-tree installation of CODES:
 ```
     cd ~/codes-dev
     git clone http://github.com/codes-org/codes.git
@@ -94,3 +106,6 @@ Testsuite summary for codes 1.1.0
 
 
 If a test fails, you can call `cat ./test-suite.log` from the build directory where you ran `make check`. This will give more detailed information about the tests that failed. If a lot of tests have failed, this is likely indicative of something going wrong in the installation process. If you cannot resolve the issue, please feel free to open a [GitHub Issue](https://github.com/codes-org/codes/issues) on the repo about the problem (make sure to include the contents of `./test-suite.log`!).
+
+# Next Up:
+## [Tutorial: CODES Synthetic Workload Development](tutorial-codes-synthetic-workload-development)
