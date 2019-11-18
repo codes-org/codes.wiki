@@ -1,16 +1,53 @@
 # Tutorial: CODES Installation
 
 ## Dependencies
-1. Autoconf --version >=2.67
-2. Automake --version >= 1.16
-3. Bison (3.4 tested)
-4. Flex  (2.5.35 tested)
-5. pkg-config (0.29.2 tested)
-6. MPI (Currently preferring OpenMPI 4.0)
-7. ROSS*
+1. gcc/g++ (7.3 tested)
+2. Autoconf --version >=2.67
+3. Automake --version >= 1.16
+4. libtool (2.4.6 tested)
+5. Bison (3.4 tested)
+6. Flex  (2.5.35 tested)
+7. pkg-config (0.29.2 tested)
+8. MPI (Currently preferring OpenMPI 4.0)
+9. Cmake --version >= 3.5
+10. ROSS (latest master release*)
 
-### *ROSS
-CODES master branch is designed to always be up to date with the latest master branch of ROSS - but this isn't a perfect system and CODES/ROSS release pairs are recommended unless you need the latest CODES version. Each CODES release will have a specific recommended ROSS version that is tested to work in the description of said release.
+### gcc/g++
+ROSS is a C project, CODES is a C/C++ project. As such it is necessary to have the ability to compile C/C++ code in your development environment - preferably with gcc/g++. This is available on most package managers.
+
+`sudo apt-get install gcc`
+
+### Autotools: Autoconf/Automake
+CODES is currently built with the GNU autotools build system. It generates the makefile necessary to install CODES.
+
+`sudo apt-get install autoconf automake`
+
+### libtool
+Libtool is used by autotools as an interface to simplify library installation.
+
+`sudo apt-get install libtool`
+
+### Bison/Flex
+Bison and Flex are both required by codes as they provide certain file parsing and meta-programming-like abilities.
+
+`sudo apt-get install bison flex`
+
+### pkg-config
+CODES uses pkg-config to understand the ROSS library libROSS.a and linking information for it.
+
+### MPI
+CODES and ROSS need MPI in order to run in parallel. Easy parallelization is a core feature of ROSS and CODES and so in order to use them to the fullest extent: MPI is required. We recommend the OpenMPI implementation currently.
+
+There is a somewhat outdated instruction on how to install via apt-get as well as instructions for manual installation of the binaries via a .rpm file at:
+http://lsi.ugr.es/jmantas/pdp/ayuda/datos/instalaciones/Install_OpenMPI_en.pdf
+
+### CMake
+ROSS, unlike CODES, is a CMake built project. It generates the makefile needed to install ROSS.
+
+`sudo apt-get install cmake-curses-gui`
+
+### ROSS
+*CODES master branch is designed to always be up to date with the latest master branch of ROSS - but this isn't a perfect system and CODES/ROSS release pairs are recommended unless you need the latest CODES version. Each CODES release will have a specific recommended ROSS version that is tested to work in the description of said release.
 
 #### Installing ROSS
 Detailed installation can be found here: https://ross-org.github.io/setup/installation.html
