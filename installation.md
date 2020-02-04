@@ -1,3 +1,10 @@
+# NOTE:
+-----------------
+This page is slightly out of date. An up-to-date walkthrough guide of installing CODES can be found in our tutorials section:
+
+[Tutorial: CODES Installation](tutorial-installation)
+
+
 # Installation Guide
 -----------------
 
