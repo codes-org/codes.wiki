@@ -33,7 +33,7 @@ Historically, the CODES project has been a collaboration between the Mathematics
 
 * [CODES network modeling](codes-networks)
    * [Multi-rail fat tree network model](codes-fattree)
-   * [Dragonfly network model(Dally style)](codes-dragonfly-old)
+   * [Dragonfly network model(Legacy Dally style)](codes-dragonfly-old)
    * [Dragonfly network model(Cray style)](codes-dragonfly)
    * [Torus network model](codes-torus)
   * [Slim fly network model](codes-slimfly)
