@@ -15,6 +15,7 @@ Historically, the CODES project has been a collaboration between the Mathematics
 
 ## Contributing To CODES:
 * [Creating a Contribution](Create-a-Contribution)
+* [Join our Mailing List](https://mailchi.mp/75d0c8aa42c3/codes-user-group)
 
 ## Links
 * [Installation Guide](installation)
