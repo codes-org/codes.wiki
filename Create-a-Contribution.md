@@ -20,6 +20,8 @@ CODES is an open-source project and we welcome contributions from anyone that wo
 3) Help others be able to use your contribution. Explain how to use it. Are there tertiary files that must be generated with a supplied script? What configuration parameters must be set?
 
 ### Step 4: Create a Pull Request
+0) Familiarize yourself with our git workflow design. We've based our workflow on this model: [https://nvie.com/posts/a-successful-git-branching-model/](https://nvie.com/posts/a-successful-git-branching-model/). As such, your full contribution PR should be aimed to merge into the `develop` branch.
+
 1) Create your pull request. Try to make your commits meaningful and descriptive, avoid making changes that aren't described in the commit. Squash or rebase your commits to clean it up.
 
 2) Describe your pull request. What does it address (link the issue if it exists), why is it important, link to any documentation created as well.
