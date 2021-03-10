@@ -48,7 +48,47 @@ cd codes
 ./prepare.sh
 mkdir build
 cd build
-../configure --prefix=`pwd` PKG_CONFIG_PATH=$ROSS_PREFIX/lib/pkgconfig CC=mpicc CXX=mpicxx CFLAGS=-g CXXFLAGS=-g
+../configure --disable-shared --enable-static --prefix=`pwd` PKG_CONFIG_PATH=$ROSS_PREFIX/lib/pkgconfig CC=mpicc CXX=mpicxx CFLAGS=-g CXXFLAGS=-g
 
 make install
+```
+
+As your configure arguments get longer and more complicated, it might help to have a bash script to organize it. Bringing in DUMPI and SWM compatibility, for example, make this long and easy to mess up. Below is an example bash script to call inside your CODES build directory.
+
+```
+#! /bin/bash
+
+PREFIX=
+ROSS_PKG_CFG=
+
+DUMPI_BUILD_PATH=
+SWM_PATH=
+SWM_PKG_CFG=
+
+ARGOBOTS_PKG_CFG=
+
+OTHER_ARGS="--disable-shared--enable-static"
+
+CODES_CFLAGS="-g"
+CODES_CXXFLAGS="-g"
+
+PKG_CONFIG_PATH="$ROSS_PKG_CFG"
+WITH_ARGS=""
+
+if [[ -n "$DUMPI_BUILD_PATH" ]]; then
+    WITH_ARGS+="--with-dumpi=$DUMPI_BUILD_PATH "
+fi
+
+if [[ -n "$SWM_PATH" ]]; then
+    PKG_CONFIG_PATH+=":$SWM_PKG_CFG"
+    if [[ -z "$ARGOBOTS_PKG_CFG" ]]; then
+        echo "Argobots pkg config path required if using SWM"
+        exit 1
+    fi
+    PKG_CONFIG_PATH+=":$ARGOBOTS_PKG_CFG"
+    WITH_ARGS+="--with-online=$SWM_PATH "
+fi
+
+#Execute from within codes build directory inside of codes source
+../configure --prefix=$PREFIX $WITH_ARGS $OTHER_ARGS PKG_CONFIG_PATH=$PKG_CONFIG_PATH CC=mpicc CXX=mpicxx CFLAGS=$CODES_CFLAGS CXXFLAGS=$CODES_CXXFLAGS
 ```
