@@ -157,6 +157,9 @@ CONFIG="$CODES_LOC/src/network-workloads/conf/dragonfly-dally/dfdally_72.conf"
 
 RANKS=4
 TRAFFIC=1
+NUM_MESSAGES=10
+PAYLOAD_SIZE=8192
+ARRIVAL_TIME=100000
 
 # Let's create a parent directory where we will put our EXP_NAME output file directory into if it doesn't already exist
 LP_IO_PARENT_DIR="lpio"
@@ -173,8 +176,31 @@ then
 fi
 
 LP_IO_DIR="$EXP_NAME-$count"
-mpirun -np $RANKS $BIN --sync=3 --lp-io-dir=$LP_IO_PARENT_DIR/$LP_IO_DIR --lp-io-use-suffix=1 -- $CONFIG | tee "$OUT_DIR/$LP_IO_DIR.txt"
+mpirun -np $RANKS $BIN --sync=3 --traffic=$TRAFFIC --num_messages=$NUM_MESSAGES --payload_sz=$PAYLOAD_SIZE --arrival_time=$ARRIVAL_TIME --lp-io-dir=$LP_IO_PARENT_DIR/$LP_IO_DIR --lp-io-use-suffix=1 -- $CONFIG | tee "$OUT_DIR/$LP_IO_DIR.txt"
 ```
 
-If we save this bash script as example-dfdally.sh and `chmod +x example-dfdally.sh` to make it executable, we can now just directly call `./example-dfdally.sh` and CODES should execute the simulation!
+If we save this bash script as example-dfdally.sh and `chmod +x example-dfdally.sh` to make it executable, we can now just directly call `./example-dfdally.sh` and CODES should execute the simulation! We'll get some statistics output:
+
+```
+Average number of hops traversed 3.383333 average chunk latency 18.790354 us maximum chunk latency 30.917578 us avg message size 8192.000000 bytes finished messages 720 finished chunks 1440
+
+ADAPTIVE ROUTING STATS: 1440 chunks routed minimally 0 chunks routed non-minimally completed packets 1440 
+
+Total packets generated 1440 finished 1440 Locally routed- same router 10 different-router 112 Remote (inter-group) 1318 
+
+Synthetic Workload LP Stats: Mean Message Latency: 21.373816 us,  Maximum Message Latency: 32.834938 us, Total Messages Received: 2160
+	Maximum Workload End Time 1030927.59
+```
+
+We can verify that we generated the correct amount of packets as what we'd expect. Each of the 72 compute nodes generated 10 messages of 8192 in size. At a packet size of 4096, that means that each of the 720 total messages required two packets to facilitate which results in 1440 total generated packets. We can see from the network side, the average latency of each chunk (packet) but we can also see the latency of the messages which is the time it takes for the entire 8192 message to be transmitted through the network.
+
+There are also other additional output files which give more detailed information about specific link statistics, node statistics, and workload rank statistics. The location of these files are given in the stdout:
+
+```
+LP-IO: writing output to lpio/simple-dfdally-example-0-11840-1616010420/
+LP-IO: data files:
+   lpio/simple-dfdally-example-0-11840-1616010420/dragonfly-cn-stats
+   lpio/simple-dfdally-example-0-11840-1616010420/dragonfly-link-stats
+   lpio/simple-dfdally-example-0-11840-1616010420/synthetic-stats
+```
 
