@@ -6,13 +6,14 @@ Our simulations build upon the Rensselaer Optimistic Simulation System (ROSS), a
 
 Historically, the CODES project has been a collaboration between the Mathematics and Computer Science department at Argonne National Laboratory and Rensselaer Polytechnic Institute. We have collaborated with researchers at University of California at Davis to come up with novel methods for analysis and visualizations of large-scale event driven simulations. We have also collaborated with Lawrence Livermore National Laboratory for modeling HPC interconnect systems.
 
-## Tutorials:
+## Tutorials and Introductions:
 
 * [PDES and ROSS: Starting from Scratch](tutorial-pdes-ross)
 * [CODES Overivew](tutorial-codes-overview)
 * [Installing CODES](tutorial-installation)
 * [Synthetic Workload Development](tutorial-codes-synthetic-workload-development)
 * [CODES Inner Workings: How does CODES actually work?](tutorial-codes-interactions)
+* [CODES Development Ideology](codes-development-ideology)
 
 ## Contributing To CODES:
 * [Creating a Contribution](Create-a-Contribution)
