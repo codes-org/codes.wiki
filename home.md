@@ -12,6 +12,7 @@ Historically, the CODES project has been a collaboration between the Mathematics
 * [CODES Overivew](tutorial-codes-overview)
 * [Installing CODES](tutorial-installation)
 * [Synthetic Workload Development](tutorial-codes-synthetic-workload-development)
+* [CODES Inner Workings: How does CODES actually work?](tutorial-codes-interactions)
 
 ## Contributing To CODES:
 * [Creating a Contribution](Create-a-Contribution)
