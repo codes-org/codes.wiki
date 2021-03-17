@@ -138,3 +138,43 @@ The files for the last two configuration parameters are generated using a python
 
 
 # Executing our Simulation
+
+CODES simulations are created with the command line. It can be all done in a single line but it is often easier (particularly with more complicated CODES configurations and workloads) to create a bash script and use a text editor to edit it as these single line commands can become quite long. So let's create a simple bash script that executes the simulation we've been building:
+
+```
+#! /bin/bash
+
+# name our experiment (this will specify the name of a directory where certain model output files will be created)
+EXP_NAME="simple-dfdally-example"
+# let's create some variable that we can set so that we can add some unique number and not overwrite saved stdout files
+count=0
+
+CODES_LOC="<PATH-TO>/codes"
+CODES_BUILD_LOC="$CODES_LOC/build"
+
+BIN="$CODES_BUILD_LOC/src/network-workloads/model-net-synthetic-dragonfly-all"
+CONFIG="$CODES_LOC/src/network-workloads/conf/dragonfly-dally/dfdally_72.conf"
+
+RANKS=4
+TRAFFIC=1
+
+# Let's create a parent directory where we will put our EXP_NAME output file directory into if it doesn't already exist
+LP_IO_PARENT_DIR="lpio"
+if [ ! -d $LP_IO_PARENT_DIR ]
+then
+    mkdir $LP_IO_PARENT_DIR
+fi
+
+# Let's create a parent directory where we will put our simulation standard output file into if it doesn't already exist
+OUT_DIR="stdout"
+if [ ! -d $OUT_DIR ]
+then
+    mkdir $OUT_DIR
+fi
+
+LP_IO_DIR="$EXP_NAME-$count"
+mpirun -np $RANKS $BIN --sync=3 --lp-io-dir=$LP_IO_PARENT_DIR/$LP_IO_DIR --lp-io-use-suffix=1 -- $CONFIG | tee "$OUT_DIR/$LP_IO_DIR.txt"
+```
+
+If we save this bash script as example-dfdally.sh and `chmod +x example-dfdally.sh` to make it executable, we can now just directly call `./example-dfdally.sh` and CODES should execute the simulation!
+
