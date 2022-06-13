@@ -15,7 +15,7 @@
 ### gcc/g++
 ROSS is a C project, CODES is a C/C++ project. As such it is necessary to have the ability to compile C/C++ code in your development environment - preferably with gcc/g++. This is available on most package managers.
 
-`sudo apt-get install gcc`
+`sudo apt-get install gcc g++`
 
 ### Autotools: Autoconf/Automake
 CODES is currently built with the GNU autotools build system. It generates the makefile necessary to install CODES.
