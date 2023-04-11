@@ -1,6 +1,6 @@
 # Installing Union with CODES
 
-This page describes the step-by-step process to compile Union and its dependencies and enable online simulation with CODES. First, create a directory in which all these dependencies will be installed. In the following, we will assume this directory is $HOME/CODES.
+This page describes the step-by-step process to compile Union and its dependencies and enable Union online simulation with CODES. First, create a directory in which all these dependencies will be installed. In the following, we will assume this directory is $HOME/CODES.
 
 ### Installing Conceptual
 
