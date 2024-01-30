@@ -6,7 +6,7 @@ and workload surrogates). In this page, we document how to compile and run CODES
 that demonstrate the capabilities of surrogates.
 
 **To follow the instructions here presented, download
-[this compressed file](/assets/CODES-kronos-develop.tar.gz).**
+[this compressed file](assets/CODES-kronos-develop.tar.gz).**
 
 ## Compile
 
