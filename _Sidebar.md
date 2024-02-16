@@ -13,3 +13,4 @@
 ## Kronos-develop branch
 
 * [Installing Kronos-develop branch](kronos-develop)
+* [Director and surrogate API](kronos-surrogate-director-api)
