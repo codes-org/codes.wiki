@@ -1,4 +1,4 @@
-# CODES kronos-develop branch
+# old CODES kronos-develop branch
 
 Kronos is the tagname for our current (as of Jan 2024) funding project. The objective of
 the project is to speed up CODES simulations via the use of surrogates (network surrogates

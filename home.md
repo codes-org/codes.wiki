@@ -6,6 +6,10 @@ Our simulations build upon the Rensselaer Optimistic Simulation System (ROSS), a
 
 Historically, the CODES project has been a collaboration between the Mathematics and Computer Science department at Argonne National Laboratory and Rensselaer Polytechnic Institute. We have collaborated with researchers at University of California at Davis to come up with novel methods for analysis and visualizations of large-scale event driven simulations. We have also collaborated with Lawrence Livermore National Laboratory for modeling HPC interconnect systems.
 
+## Quick startup
+
+Check [install and experiments scripts](install-and-experiments-CODES-v1.5.0) for a quick guide on how to compile and run some experiments in CODES v1.5.0.
+
 ## Tutorials and Introductions
 
 * [PDES and ROSS: Starting from Scratch](tutorial-pdes-ross)
@@ -15,12 +19,6 @@ Historically, the CODES project has been a collaboration between the Mathematics
 * [CODES Inner Workings: How does CODES actually work?](tutorial-codes-interactions)
 * [CODES Development Ideology](codes-development-ideology)
 * [Execution Example: 1D Dragonfly](codes-example-dragonfly-dally)
-
-## Develop branches
-
-Instructions for current in-development branches.
-
-* [Installing Kronos-develop branch](kronos-develop)
 
 ## Contributing To CODES
 
@@ -52,3 +50,4 @@ Some of the links below might contain woefully outdated info. They are kept for 
     * [Installing CODES on CCI's AiMOS Power9 Supercomputer](Installing-CODES-on-CCI's-AiMOS-Power9-Supercomputer)
 * [Using ROSS Instrumentation with CODES](Using-ROSS-Instrumentation-with-CODES)
 * [Storage/utility models](codes-storage-models)
+* [Implementation details for Network Surrogate - Packet latency prediction](packet-latency-surrogate-director-api)
